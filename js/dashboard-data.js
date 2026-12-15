@@ -12,16 +12,16 @@ const DASHBOARD_DATA = {
   // ── META ────────────────────────────────────────────────────────────────────
   meta: {
     version: "4.0.0",
-    timestamp: "14 Dec 2026 09:36 HKT",
-    day: 290,
+    timestamp: "15 Dec 2026 15:23 HKT",
+    day: 291,
     dayDate: "13 APR 2026",
     threatLevel: "HIGH",
     threatClass: "threat-red",
-    tacoScore: 21,
+    tacoScore: 20,
     tacoMax: 100,
     tacoPrev: 18,
     tacoPrevDay: 42,
-    tacoRegime: "BRENT $85.37",
+    tacoRegime: "BRENT $84.86",
     tacoRegimeLabel: "CEASEFIRE DAY 5: Vance 21-hour marathon talks in Islamabad END WITHOUT DEAL. Trump: 'We've won — whether we make a deal makes no difference.' US announces naval blockade of Hormuz. Mojtaba Khamenei breaks silence, vows revenge for father's assassination. Netanyahu rules out Lebanon ceasefire. Brent $101.53 (+6.7%). WTI $104.17 (+7.9%). VIX 19.23 (-1.3%). Gold $4,737 (-1.1%). CPI surges to 3.3% (gasoline +21.2%). Ceasefire nominally holds but diplomatic path severely damaged.",
     tacoRegimeColor: "#ef4444",
     tacoPhase: "ceasefire",
@@ -35,81 +35,81 @@ const DASHBOARD_DATA = {
   // ── FINANCIAL KPIs — Market Signals Tab ─────────────────────────────────────
   // NOTE: Wednesday 18 Mar — Full market day. Brent spiked to $108.52 on South Pars attack. Gold crashed. Equities red. VIX bounced.
   kpis: {
-    brent:    { label: "Brent (ICE)",      price: 85.37, change: 0.6,   changePct: 0.71,  prevClose: 84.77, cssClass: "kpi-up",   note: "▲ +0.7% · Ceasefire relief · HL $83.58 · Hormuz: Contested" },
-    wti:      { label: "WTI (NYMEX)",      price: 76.93,  change: 0.38,   changePct: 0.5,  prevClose: 76.55,  cssClass: "kpi-up",   note: "▲ +0.5% · WTI premium persists (spread $8.44)" },
-    tnx:      { label: "US 10Y Yield",     price: 4.88,   change: -0.05,   changePct: -0.93,  prevClose: 4.93,   cssClass: "kpi-down", note: "4.88% · ▼ -0.9% · Yield steady amid ceasefire uncertainty", isPercent: true },
-    vix:      { label: "VIX",              price: 23.25,  change: -2.98,   changePct: -11.36,  prevClose: 26.23,  cssClass: "kpi-down", note: "▼ -11.4% · Risk repricing on ceasefire fragility", noDollar: true },
-    hyg:      { label: "HY Spread (HYG)",  price: 76.12,  change: 0.17,  changePct: 0.22, prevClose: 75.95,  cssClass: "kpi-flat", note: "▲ +0.2% · Credit steady — no stress signal" },
-    gold:     { label: "Gold Spot",        price: 3749.2,   change: 5.5,   changePct: 0.15, prevClose: 3743.7,   cssClass: "kpi-flat",   note: "▲ +0.1% · $3,749 · Safe-haven bid — ceasefire doubts", formatComma: true },
-    brentWtiSpread: { label: "Brent–WTI Spread", price: 8.44, change: 0.22, changePct: 2.68, prevClose: 8.22, cssClass: "kpi-up", note: "Spread $8.44 · Spread normalizing", noDollar: false },
-    ita:      { label: "ITA (Defense ETF)", price: 73.34, change: 0.92,   changePct: 1.27,  prevClose: 72.42, cssClass: "kpi-up", note: "▲ +1.3% · Defense sector — ceasefire fragility hedge" }
+    brent:    { label: "Brent (ICE)",      price: 84.86, change: 0.08,   changePct: 0.09,  prevClose: 84.78, cssClass: "kpi-flat",   note: "▲ +0.1% · Ceasefire relief · HL $83.42 · Hormuz: Closed" },
+    wti:      { label: "WTI (NYMEX)",      price: 77.12,  change: -0.4,   changePct: -0.52,  prevClose: 77.52,  cssClass: "kpi-down",   note: "▼ -0.5% · WTI premium persists (spread $7.74)" },
+    tnx:      { label: "US 10Y Yield",     price: 4.86,   change: -0.02,   changePct: -0.49,  prevClose: 4.88,   cssClass: "kpi-down", note: "4.86% · ▼ -0.5% · Yield steady amid ceasefire uncertainty", isPercent: true },
+    vix:      { label: "VIX",              price: 24.61,  change: 1.36,   changePct: 5.85,  prevClose: 23.25,  cssClass: "kpi-up", note: "▲ +5.8% · Risk repricing on ceasefire fragility", noDollar: true },
+    hyg:      { label: "HY Spread (HYG)",  price: 76.1,  change: -0.02,  changePct: -0.03, prevClose: 76.12,  cssClass: "kpi-flat", note: "▼ -0.0% · Credit widening — stress watch" },
+    gold:     { label: "Gold Spot",        price: 3727.8,   change: 38.2,   changePct: 1.04, prevClose: 3689.6,   cssClass: "kpi-up",   note: "▲ +1.0% · $3,728 · Safe-haven bid — ceasefire doubts", formatComma: true },
+    brentWtiSpread: { label: "Brent–WTI Spread", price: 7.74, change: 0.48, changePct: 6.61, prevClose: 7.26, cssClass: "kpi-up", note: "Spread $7.74 · Spread normalizing", noDollar: false },
+    ita:      { label: "ITA (Defense ETF)", price: 72.75, change: -0.59,   changePct: -0.8,  prevClose: 73.34, cssClass: "kpi-down", note: "▼ -0.8% · Defense sector pullback on peace hopes" }
   },
 
   // ── COMPACT MARKET STRIP (Overview tab) ─────────────────────────────────────
   marketStrip: [
     {
       label: 'Brent',
-      value: '$85.37',
-      delta: '+0.7%',
-      color: '#22c55e'
-    },
-    {
-      label: 'S&P 500',
-      value: '$7,066.17',
-      delta: '+0.3%',
-      color: '#22c55e'
-    },
-    {
-      label: 'VIX',
-      value: '23.25',
-      delta: '-11.4%',
-      color: '#ef4444'
-    },
-    {
-      label: 'Gold',
-      value: '$3,749.20',
+      value: '$84.86',
       delta: '+0.1%',
       color: '#22c55e'
     },
     {
+      label: 'S&P 500',
+      value: '$6,984.58',
+      delta: '-1.1%',
+      color: '#ef4444'
+    },
+    {
+      label: 'VIX',
+      value: '24.61',
+      delta: '+5.8%',
+      color: '#22c55e'
+    },
+    {
+      label: 'Gold',
+      value: '$3,727.80',
+      delta: '+1.0%',
+      color: '#22c55e'
+    },
+    {
       label: '10Y',
-      value: '4.88',
-      delta: '-0.9%',
+      value: '4.86',
+      delta: '-0.5%',
       color: '#ef4444'
     },
     {
       label: 'HYG',
-      value: '$76.12',
-      delta: '+0.2%',
-      color: '#22c55e'
+      value: '$76.10',
+      delta: '-0.0%',
+      color: '#ef4444'
     }
   ],
 
   // ── OVERVIEW TAB — TACO Sub-Scores (inline synthesis) ──────────────────────
   tacoSubScoresOverview: {
     reversibility: {
-      score: 43,
-      label: 'The military posture remains reversible in principle because no confirmed ceasefire has locked in force commitments and diplomatic channels are open. Reversibility is constrained by contested shipping, mine allegations, and the possibility that a single incident triggers retaliation.'
+      score: 32,
+      label: 'The five-day pause on strikes against energy infrastructure preserves a narrow off-ramp. Blockade enforcement, mine claims, and attack warnings make rapid reversal difficult without reciprocal maritime guarantees.'
     },
     rhetoric: {
-      score: 68,
-      label: 'Iran’s foreign minister is using conciliatory language, but Washington is still considering renewed strikes and the regional military environment remains active. The combination produces high but not maximal rhetorical intensity.'
+      score: 78,
+      label: 'Iran is threatening attacks on locations used by the US and Israel while framing the blockade as an act of war.[2] Washington is pairing coercive maritime enforcement with a temporary energy-strike pause, producing high but not maximal rhetoric intensity.'
     },
     diplomatic: {
-      score: 56,
-      label: 'Diplomatic activity is broadening through Iran, Saudi Arabia, Pakistan, Qatar, and Libya, but no confirmed ceasefire or negotiation framework has emerged. Outreach is therefore a meaningful de-escalatory signal rather than a settled process.'
+      score: 38,
+      label: 'Iran has reportedly sought mediation through Qatar, Saudi Arabia, and Oman and offered flexibility on nuclear negotiations. Tehran’s denial of bilateral talks and the absence of clear progress keep diplomacy in a stalled, indirect phase.'
     },
     marketImpl: {
       score: 72,
       label: 'Markets cautiously optimistic: Brent $98.22 (+3.7% — recovering but $11 below pre-ceasefire). VIX 21.28 (stable). S&P +2.5%. HL $96.70 (+7.3%). OI $313M (deleveraged from $559M ATH). Credit rally continuing. Defense stocks surging (+4%) on fragility concerns.'
     },
     historical: {
-      score: 57,
-      label: 'Historical analogues such as the Tanker War and later Gulf shipping crises show that limited maritime attacks often coexist with bargaining before either side accepts durable de-escalation. Base rates favor intermittent escalation and negotiated pauses over immediate full settlement when commercial traffic and external mediators remain active.'
+      score: 31,
+      label: 'Historical base rates for prolonged maritime coercion favor repeated brinkmanship and temporary pauses before a durable settlement, especially when shipping access is disputed. Comparable Gulf tanker crises and Yemen-linked Red Sea disruptions suggest high short-term volatility but do not by themselves imply an inevitable region-wide war.'
     },
     domPolitical: {
-      score: 61,
-      label: 'US political pressure favors restraint, while strike deliberations and Israeli coalition dynamics preserve incentives for continued kinetic action. Iran also faces pressure to demonstrate resilience while seeking relief through talks, limiting room for unconditional compromise.'
+      score: 74,
+      label: 'The blockade and attacks create strong pressure on both governments to demonstrate resolve, narrowing room for concessions. A short strike pause and mediator outreach provide some settlement incentive, but neither side has publicly accepted a durable compromise.'
     }
   },
 
@@ -859,39 +859,39 @@ const DASHBOARD_DATA = {
       subDesc: 'Can Trump undo this with a tweet?',
       weight: '30%',
       signal: 'Day 42 (Apr 10): ISLAMABAD TALKS UNDERWAY. First face-to-face since war began. Araghchi heading to Pakistan. Ceasefire holding — attacks ZERO on Apr 8. Hormuz transits 2-4/day (down from 8/day D41 — Iran briefly closed again). BUT: Both sides claim incompatible victories. Iran\'s 10-point plan demands: non-aggression guarantees, enrichment acceptance, sanctions removal, war damages, US withdrawal, Lebanon ceasefire. US position: nuclear material removal, Iran military destroyed, regime \'out of options.\' These demands are fundamentally irreconcilable. Score holds at 22: talks happening = positive, but structural incompatibility = no upgrade.',
-      score: 43,
+      score: 32,
       maxScore: 100,
-      weighted: '12.9',
-      scoreClass: 'taco-score-amber',
+      weighted: '9.6',
+      scoreClass: 'taco-score-red',
       isNew: true,
       hasRhetoricLink: false,
-      rationale: 'The military posture remains reversible in principle because no confirmed ceasefire has locked in force commitments and diplomatic channels are open. Reversibility is constrained by contested shipping, mine allegations, and the possibility that a single incident triggers retaliation.'
+      rationale: 'The five-day pause on strikes against energy infrastructure preserves a narrow off-ramp. Blockade enforcement, mine claims, and attack warnings make rapid reversal difficult without reciprocal maritime guarantees.'
     },
     {
       name: 'Rhetoric Intensity',
       subDesc: 'Words before weapons',
       weight: '20%',
       signal: 'Day 42: Hegseth — \'New regime is out of options and out of time, so they cut a deal.\' Nuclear material removal framed as agreed. Iran: \'Enrichment won\'t be curtailed\' — direct contradiction. Iran Ambassador to Pakistan: \'critical, sensitive stage.\' UK FM Cooper: Lebanon should be covered. Vance agreed Lebanon NOT covered. Netanyahu intensifying Beirut strikes (112 killed, 300+ wounded). Rhetoric is mixed: ceasefire-supporting on US-Iran bilateral front, but Lebanon front = escalatory. Score 48 (down from 52): net neutral-to-negative as Lebanon rhetoric intensifies.',
-      score: 68,
+      score: 78,
       maxScore: 100,
-      weighted: '13.6',
+      weighted: '15.6',
       scoreClass: 'taco-score-green',
       isNew: true,
       hasRhetoricLink: true,
-      rationale: 'Iran’s foreign minister is using conciliatory language, but Washington is still considering renewed strikes and the regional military environment remains active. The combination produces high but not maximal rhetorical intensity.'
+      rationale: 'Iran is threatening attacks on locations used by the US and Israel while framing the blockade as an act of war.[2] Washington is pairing coercive maritime enforcement with a temporary energy-strike pause, producing high but not maximal rhetoric intensity.'
     },
     {
       name: 'Diplomatic',
       subDesc: 'Backchannel to breakthrough',
       weight: '20%',
       signal: 'Day 42: HIGHEST DIPLOMATIC ACTIVITY OF THE WAR. Islamabad talks confirmed — Araghchi heading to Pakistan. Witkoff (not Rubio) leading US delegation — possible downgrade but still senior envoy. Pakistan hosting = neutral ground. Iran Ambassador: \'critical, sensitive stage.\' Framework on the table. But: 10-point plan vs US demands = collision course on enrichment, sanctions, Lebanon. UK pushing Lebanon inclusion (Cooper). Israel-Lebanon EXCLUDED from ceasefire per Vance. Score rises to 70: talks happening is the most important diplomatic signal of the entire conflict.',
-      score: 56,
+      score: 38,
       maxScore: 100,
-      weighted: '11.2',
+      weighted: '7.6',
       scoreClass: 'taco-score-amber',
       isNew: true,
       hasRhetoricLink: false,
-      rationale: 'Diplomatic activity is broadening through Iran, Saudi Arabia, Pakistan, Qatar, and Libya, but no confirmed ceasefire or negotiation framework has emerged. Outreach is therefore a meaningful de-escalatory signal rather than a settled process.'
+      rationale: 'Iran has reportedly sought mediation through Qatar, Saudi Arabia, and Oman and offered flexibility on nuclear negotiations. Tehran’s denial of bilateral talks and the absence of clear progress keep diplomacy in a stalled, indirect phase.'
     },
     {
       name: 'Historical Precedent',
@@ -910,64 +910,64 @@ const DASHBOARD_DATA = {
       subDesc: 'Money talks',
       weight: '10%',
       signal: 'Day 42: Markets rebounding on talks optimism. Brent $98.22 (+3.7%) — recovering from ceasefire crash but still $11 below pre-ceasefire $109. VIX 21.28 (+1.1% — slight uptick on fragility). S&P +2.5%. HL $96.70 (+7.3%), OI $313M (deleveraged from $559M ATH). HYG +0.6% (credit rally continues). Defense stocks surging: ITA +4%. Ceasefire PM 100% ($225M volume). Oil markets pricing Brent $90-100 range. Score 72 (down from 78): oil recovering rather than falling = markets less certain.',
-      score: 39,
+      score: 28,
       maxScore: 100,
-      weighted: '3.9',
-      scoreClass: 'taco-score-amber',
+      weighted: '2.8',
+      scoreClass: 'taco-score-red',
       isNew: true,
       hasRhetoricLink: false,
-      rationale: 'Brent near $85 after a roughly 6% daily fall and a steep weekly decline indicates markets have removed much of the immediate war premium.[5][6] The absence of visible Hormuz crossings and persistent tanker claims prevent markets from pricing a clean settlement.'
+      rationale: 'Brent near $111 remains elevated despite a reported 3% fall after a vessel passed through Hormuz, indicating markets price partial access rather than durable de-escalation.[5] The contested shipping picture leaves limited confidence in a sustained settlement.'
     },
     {
       name: 'Domestic Political',
       subDesc: 'Ballot box pressure',
       weight: '10%',
       signal: 'Day 42: Trump narrative maintaining — Hegseth: \'regime out of options.\' Military victory declared. But Witkoff (not Rubio) = less investment in diplomatic success. Polymarket: 78% Trump ends ops (↓4pp from D41), 94% conflict ends. Netanyahu acting independently — escalating Lebanon during ceasefire — is the biggest political wildcard. Iran hardliners protesting against ceasefire. Domestic pressure: if oil stays at $98 rather than falling to $85-90, CPI relief narrative weakens. Score holds at 40.',
-      score: 61,
+      score: 74,
       maxScore: 100,
-      weighted: '6.1',
-      scoreClass: 'taco-score-amber',
+      weighted: '7.4',
+      scoreClass: 'taco-score-green',
       isNew: true,
       hasRhetoricLink: false,
-      rationale: 'US political pressure favors restraint, while strike deliberations and Israeli coalition dynamics preserve incentives for continued kinetic action. Iran also faces pressure to demonstrate resilience while seeking relief through talks, limiting room for unconditional compromise.'
+      rationale: 'The blockade and attacks create strong pressure on both governments to demonstrate resolve, narrowing room for concessions. A short strike pause and mediator outreach provide some settlement incentive, but neither side has publicly accepted a durable compromise.'
     }
   ],
 
   // ── TACO ANALYTICS KPIs ────────────────────────────────────────────────────
   tacoAnalytics: {
     momentum: {
-      value: '-1.5',
-      note: 'TACO momentum is easing as Iran publicly favors talks, Saudi seeks de-escalation, and Brent has fallen sharply, but contested Hormuz traffic limits the decline.'
+      value: '+2.0',
+      note: 'TACO momentum is rising as contested mine reports, blockade enforcement, and the Riyadh missile interception outweigh the temporary energy-strike pause.'
     },
     regime: {
       value: 'NEGOTIATION DEADLOCK',
-      note: 'The regime combines a diplomatic opening with an active strike option, disputed maritime incidents, and no confirmed ceasefire.'
+      note: 'The regime combines active kinetic pressure with indirect mediation, no acknowledged bilateral talks, and a fragile five-day restraint window.'
     },
     lagSignal: {
-      value: 'Brent -2d',
-      note: 'The recent Brent decline signals that markets are pricing lower near-term escalation odds, but it may lag a sudden shipping or military shock.'
+      value: 'Brent +1d',
+      note: 'Brent’s prompt response is signaling immediate shipping risk, but the recent fall after reported passage shows prices can lag or reverse quickly when access is disputed rather than physically lost.[5]'
     },
     nextTrigger: {
-      value: 'TACO >= 22',
-      note: 'Watch for independently verified tanker or mine damage, AIS-visible Hormuz crossings, a US-Israeli strike decision, Houthi attacks on commercial shipping, and a formal US-Iran contact announcement.'
+      value: 'TACO >= 25',
+      note: 'Watch for independently confirmed tanker damage, a US or Iranian casualty, convoy passage, Houthi attacks on shipping or Saudi infrastructure, and a public reciprocal ceasefire proposal.'
     }
   },
 
   // ── CHART DATA (consolidates data.js + charts.js hardcoded data) ───────────
   chartData: {
-    labels: ['Feb 28', 'Mar 1', 'Mar 2', 'Mar 3', 'Mar 4', 'Mar 5', 'Mar 6', 'Mar 7', 'Mar 8', 'Mar 9', 'Mar 10', 'Mar 11', 'Mar 12', 'Mar 13', 'Mar 14', 'Mar 15', 'Mar 16', 'Mar 17', 'Mar 18', 'Mar 19', 'Mar 20', 'Mar 21', 'Mar 22', 'Mar 23', 'Mar 24', 'Mar 25', 'Mar 26', 'Mar 27', 'Mar 28', 'Mar 29', 'Mar 30', 'Mar 31', 'Apr 1', 'Apr 2', 'Apr 3', 'Apr 4', 'Apr 5', 'Apr 6', 'Apr 7', 'Apr 8', 'Apr 9', 'Apr 10', 'Apr 11', 'Apr 12', 'Apr 13', 'Apr 14', 'Apr 15', 'Apr 16', 'Apr 17', 'Apr 18', 'Apr 19', 'Apr 20', 'Apr 21', 'Apr 22', 'Apr 23', 'Apr 24', 'Apr 25', 'Apr 26', 'Apr 27', 'Apr 28', 'Apr 29', 'Apr 30', 'May 1', 'May 2', 'May 3', 'May 4', 'May 5', 'May 6', 'May 7', 'May 8', 'May 9', 'May 10', 'May 11', 'May 12', 'May 13', 'May 14', 'May 15', 'May 16', 'May 17', 'May 18', 'May 19', 'May 20', 'May 21', 'May 22', 'May 23', 'May 24', 'May 25', 'May 27', 'May 28', 'May 29', 'May 30', 'May 31', 'Jun 1', 'Jun 2', 'Jun 3', 'Jun 4', 'Jun 5', 'Jun 6', 'Jun 7', 'Jun 8', 'Jun 9', 'Jun 10', 'Jun 11', 'Jun 12', 'Jun 13', 'Jun 14', 'Jun 15', 'Jun 16', 'Jun 17', 'Jun 18', 'Jun 19', 'Jun 20', 'Jun 21', 'Jun 22', 'Jun 23', 'Jun 24', 'Jun 25', 'Jun 26', 'Jun 27', 'Jun 28', 'Jun 29', 'Jun 30', 'Jul 1', 'Jul 2', 'Jul 3', 'Jul 4', 'Jul 5', 'Jul 6', 'Jul 7', 'Jul 8', 'Jul 9', 'Jul 10', 'Jul 11', 'Jul 12', 'Jul 13', 'Jul 14', 'Jul 15', 'Jul 16', 'Jul 17', 'Jul 18', 'Jul 19', 'Jul 20', 'Jul 21', 'Jul 22', 'Jul 23', 'Jul 24', 'Jul 26', 'Jul 27', 'Jul 28', 'Jul 29', 'Jul 30', 'Jul 31', 'Aug 1', 'Aug 2', 'Aug 3', 'Aug 4', 'Aug 5', 'Aug 6', 'Aug 7', 'Aug 8', 'Aug 9', 'Aug 10', 'Aug 11', 'Aug 12', 'Aug 13', 'Aug 14', 'Aug 15', 'Aug 16', 'Aug 17', 'Aug 18', 'Aug 19', 'Aug 20', 'Aug 21', 'Aug 22', 'Aug 23', 'Aug 24', 'Aug 25', 'Aug 26', 'Aug 27', 'Aug 28', 'Aug 29', 'Aug 30', 'Aug 31', 'Sep 1', 'Sep 2', 'Sep 3', 'Sep 4', 'Sep 5', 'Sep 6', 'Sep 7', 'Sep 8', 'Sep 9', 'Sep 10', 'Sep 11', 'Sep 12', 'Sep 13', 'Sep 14', 'Sep 15', 'Sep 16', 'Sep 17', 'Sep 18', 'Sep 19', 'Sep 20', 'Sep 21', 'Sep 22', 'Sep 23', 'Sep 24', 'Sep 25', 'Sep 26', 'Sep 27', 'Sep 28', 'Sep 29', 'Sep 30', 'Oct 1', 'Oct 2', 'Oct 3', 'Oct 4', 'Oct 5', 'Oct 6', 'Oct 7', 'Oct 8', 'Oct 9', 'Oct 10', 'Oct 11', 'Oct 12', 'Oct 13', 'Oct 14', 'Oct 15', 'Oct 16', 'Oct 17', 'Oct 18', 'Oct 19', 'Oct 20', 'Oct 21', 'Oct 22', 'Oct 23', 'Oct 24', 'Oct 25', 'Oct 26', 'Oct 27', 'Oct 28', 'Oct 29', 'Oct 30', 'Oct 31', 'Nov 1', 'Nov 2', 'Nov 3', 'Nov 4', 'Nov 5', 'Nov 6', 'Nov 7', 'Nov 8', 'Nov 9', 'Nov 10', 'Nov 11', 'Nov 12', 'Nov 13', 'Nov 14', 'Nov 15', 'Nov 16', 'Nov 17', 'Nov 18', 'Nov 19', 'Nov 20', 'Nov 21', 'Nov 22', 'Nov 23', 'Nov 24', 'Nov 25', 'Nov 26', 'Nov 27', 'Nov 28', 'Nov 29', 'Nov 30', 'Dec 1', 'Dec 3', 'Dec 4', 'Dec 5', 'Dec 6', 'Dec 7', 'Dec 8', 'Dec 10', 'Dec 11', 'Dec 12', 'Dec 13', 'Dec 14'],
-    brent: [73.2, 80.1, 86.4, 91.7, 94.3, 89.5, 88.0, 91.2, 94.0, 95.4, 90.3, 91.98, 95.8, 100.46, 103.14, 103.14, 106.11, 101.6, 108.52, 116.45, 106.93, 112.89, 112.89, 101.34, 103.5, 100.59, 105.61, 109.97, 109.97, 109.97, 107.9, 107.6, 101.22, 109.37, 109.03, 109.03, 109.03, 108.28, 110.47, 102.5, 95.02, 96.06, 96.06, 96.06, 101.53, 95.87, 95.34, 97.41, 89.03, 90.38, 95.42, 95.12, 94.3, 99.1, 102.92, 106, 106.23, 111.95, 111.95, 111.95, 105.43, 108.07, 111.2, 112.4, 113.49, 99.5, 97.84, 99.93, 103.61, 107.52, 107.38, 105.42, 108.31, 108.05, 110.52, 108.18, 106.87, 103.04, 98.29, 92.55, 94.46, 91.05, 96.95, 94.91, 97.56, 94.83, 94.87, 94.38, 92.75, 92.09, 92.22, 88.38, 83.03, 80.08, 80.09, 78.55, 79.66, 77.04, 76.94, 74.47, 73.43, 73.11, 73.38, 74.41, 72.02, 70.38, 71.51, 72.02, 72.6, 78.08, 78.68, 76.49, 79.1, 86.47, 85.35, 84.59, 85.97, 88.25, 90.71, 94.55, 98.46, 97.46, 90.61, 84.59, 87.89, 87.07, 88.33, 83, 81.44, 80.1, 80.32, 81.85, 84.8, 88.82, 89.01, 87.19, 87, 88.94, 91.05, 92.08, 93.82, 93.59, 90.92, 88.13, 85.07, 88.59, 88.28, 91.38, 92.29, 94.81, 97.17, 95.45, 96.7, 98.74, 100.58, 101.99, 103.88, 107.56, 107.43, 107.74, 103.63, 103.33, 101.23, 98.06, 99.12, 105.23, 105.34, 108.26, 97.41, 97.23, 100.41, 99.64, 102.58, 98.49, 101.88, 104.38, 102.92, 105.74, 104.55, 106.45, 104.04, 105.69, 108.66, 111.28, 110.84, 112.02, 114.31, 115.03, 115.92, 114.42, 110.37, 113.14, 108.62, 105.52, 102.42, 96.09, 97.48, 97.53, 89.9, 92.99, 91.87, 95.45, 95.37, 92.79, 92.27, 92.61, 90.34, 91.89, 89.12, 91.35, 90.13, 92.31, 91.9, 91.72, 93.7, 91.66, 89.44, 90.74, 90.09, 88.43, 85.37],
-    vix: [22.1, 26.4, 28.9, 30.2, 31.8, 30.1, 29.4, 28.7, 27.6, 26.9, 25.8, 24.93, 25.72, 27.29, 27.19, 27.19, 26.13, 22.24, 23.23, 25.93, 24.82, 26.78, 26.78, 24.48, 26.77, 25.25, 27.15, 28.63, 28.63, 28.63, 30.51, 28.62, 24.23, 27.72, 23.87, 23.87, 23.87, 23.88, 25.71, 21.5, 21.23, 19.31, 19.31, 19.31, 19.23, 18, 18.36, 18.94, 17.61, 17.48, 17.48, 19.53, 18.86, 19.12, 19.64, 19.16, 18.94, 18.92, 18.92, 18.92, 17.84, 18.01, 17.1, 18.06, 17.75, 16.23, 17.48, 17.09, 18.18, 18.75, 17.86, 17.88, 18.88, 18.76, 18.01, 17.99, 17.71, 16.96, 16.63, 16.8, 16.17, 15.79, 16, 16.04, 15.99, 16.52, 15.76, 18.72, 18.15, 20.8, 21.1, 19.34, 16.33, 15.84, 16.41, 17.15, 16.91, 17.5, 19.73, 18.83, 18.01, 20.18, 18.52, 17.41, 16.69, 16.56, 15.95, 16.32, 15.83, 18.31, 16.72, 15.96, 16.42, 17.54, 16.38, 16.01, 18.06, 18.03, 17.76, 17.47, 18.14, 18.78, 17.76, 19.13, 18.35, 19.16, 17.01, 15.99, 15.62, 16.66, 15.95, 15.26, 15.44, 15.5, 15.41, 14.6, 14.53, 14.97, 15.93, 15.86, 15.15, 15.74, 15.93, 15.87, 15.71, 14.49, 14.43, 15.21, 15.87, 16.75, 15.42, 14.22, 15.06, 15.53, 16.23, 16.49, 17.19, 18.08, 17.52, 16.96, 16.08, 15.34, 14.93, 14.8, 14.18, 16.39, 15.36, 16.31, 16.18, 15.98, 16.61, 15.96, 16.31, 15.43, 15.51, 15.72, 15.21, 15.47, 15.29, 15.2, 17.48, 16.13, 18.62, 18.72, 17.47, 18.52, 19.55, 19.22, 18.23, 17.52, 17.03, 18.38, 18.8, 21.36, 18.49, 16.87, 25.75, 24.02, 19.9, 18.68, 18.2, 18.52, 20.06, 23.67, 23.6, 22.14, 29.84, 30.33, 27.5, 29.54, 26.93, 24.9, 23.55, 21.38, 21.03, 20.93, 23.26, 21.83, 20.73, 26.23, 23.25],
-    hyg: [80.0, 79.1, 78.3, 77.8, 77.4, 77.8, 78.1, 78.5, 79.0, 79.3, 79.6, 80.1, 79.9, 79.36, 79.2, 79.2, 79.2, 79.75, 79.68, 79.4, 79.66, 78.92, 78.92, 79.53, 79.19, 79.52, 79.42, 78.9, 78.9, 78.9, 78.72, 78.82, 79.56, 79.37, 79.56, 79.56, 79.56, 79.63, 79.55, 79.9, 80.14, 80.28, 80.28, 80.28, 79.96, 80.43, 80.5, 80.34, 80.65, 80.65, 80.65, 80.65, 80.58, 80.37, 80.5, 80.37, 80.48, 80.51, 80.51, 80.51, 80.4, 80.13, 80.38, 80.06, 79.8, 79.92, 80.16, 79.86, 80.14, 79.98, 79.87, 79.91, 79.85, 79.62, 79.54, 79.35, 79.86, 79.9, 79.91, 80.18, 80.08, 80.23, 79.74, 79.84, 79.72, 79.68, 79.83, 79.57, 79.54, 79.62, 79.64, 79.94, 80.14, 80.03, 80.03, 79.73, 80.01, 79.94, 79.94, 79.87, 79.85, 79.88, 79.92, 80.01, 79.97, 79.59, 79.71, 79.78, 79.87, 79.76, 79.66, 79.75, 79.71, 79.52, 79.68, 79.81, 79.8, 79.65, 79.68, 79.65, 79.52, 79.23, 79.23, 79.27, 79.42, 79.24, 79.47, 79.48, 79.31, 79.55, 79.52, 79.46, 79.61, 79.48, 79.51, 79.61, 79.79, 79.71, 79.61, 79.53, 79.71, 79.56, 79.61, 79.7, 79.92, 79.86, 79.74, 79.74, 79.81, 79.1, 79.11, 79.21, 79.16, 79.16, 79.12, 78.98, 78.62, 78.6, 78.53, 78.38, 78.42, 78.72, 78.53, 78.68, 78.67, 78.1, 77.89, 77.86, 77.54, 77.36, 77.21, 76.9, 76.91, 76.98, 77.27, 77.18, 77.14, 77.23, 77.29, 77.09, 76.81, 77.13, 76.86, 76.83, 76.83, 76.98, 77.1, 77.05, 77.2, 77.6, 77.59, 77.58, 77.43, 76.89, 76.98, 77.52, 77.28, 77.23, 77.51, 77.18, 77.35, 76.98, 76.94, 76.73, 76.63, 76.65, 76.53, 76.33, 76.52, 76.43, 76.52, 76.52, 76.61, 76.62, 76.33, 76.39, 76.16, 76.21, 76.34, 75.95, 76.12],
-    sp500: [6050, 5940, 5870, 5820, 5790, 5810, 5840, 5870, 5910, 6100, 6250, 6310, 6781, 6672, 6632, 6632, 6632, 6734.51, 6682.77, 6624.7, 6606.49, 6506.48, 6506.48, 6631.26, 6546.85, 6605.87, 6591.9, 6477.26, 6477.26, 6477.26, 6368.85, 6343.72, 6528.52, 6575.32, 6582.69, 6582.69, 6582.69, 6608.75, 6578.67, 6720.0, 6779.38, 6824.66, 6824.66, 6824.66, 6816.89, 6934.41, 6966.78, 7016.5, 7111.38, 7126.05, 7126.05, 7126.06, 7109.14, 7064.01, 7137.9, 7108.4, 7165.08, 7173.91, 7173.91, 7173.91, 7138.8, 7135.95, 7209.01, 7230.12, 7200.75, 7259.22, 7365.12, 7337.11, 7398.93, 7412.84, 7400.96, 7444.25, 7501.24, 7404.44, 7403.05, 7353.61, 7432.97, 7445.72, 7473.47, 7519.12, 7519.91, 7563.63, 7585.95, 7593.96, 7584.88, 7553.68, 7584.31, 7434.97, 7405.73, 7386.65, 7310.88, 7394.3, 7569.07, 7545.6, 7519.79, 7420.1, 7500.58, 7477.34, 7472.79, 7365.46, 7358.22, 7357.49, 7390.06, 7440.43, 7499.36, 7483.23, 7483.24, 7512.55, 7537.43, 7503.85, 7482.71, 7543.64, 7575.39, 7515.34, 7543.59, 7572.4, 7533.77, 7457.69, 7443.28, 7509.2, 7498.96, 7408.3, 7411.98, 7413.18, 7428.78, 7316.15, 7437.63, 7489.72, 7600.5, 7736.52, 7723.55, 7709.96, 7757.64, 7753.11, 7728.2, 7748.5, 7798.99, 7785.76, 7745.06, 7691.76, 7707.98, 7641.16, 7674.37, 7652.86, 7677.28, 7730.11, 7709.9, 7711.76, 7686.14, 7631.47, 7666.6, 7747.71, 7718.6, 7718.6, 7673.52, 7636.36, 7591.7, 7656.98, 7619.98, 7585.73, 7551.81, 7637.76, 7650.5, 7764.7, 7764.64, 7706.03, 7704.13, 7743.41, 7683.69, 7670.84, 7651.54, 7666.45, 7722.72, 7773.95, 7818.93, 7801.77, 7765.36, 7811.54, 7807.24, 7805.45, 7718.94, 7744.06, 7659.44, 7690.73, 7712.57, 7757.17, 7663.43, 7623.68, 7676.77, 7722.6, 7743.98, 7720.39, 7580.07, 7541.4, 7568.92, 7688.62, 7353.73, 7376.86, 7549.94, 7520.93, 7619.38, 7592.4, 7561.67, 7416.59, 7340.53, 7323.63, 7175.83, 6910.39, 7237.17, 7201.09, 7182.78, 7182.78, 7297.49, 7344.73, 7401.26, 7303.11, 7222.2, 7253.49, 7257.27, 7048.43, 7066.17],
-    taco: [45, 40, 35, 30, 26, 22, 18, 15, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 2, 2, 2, 2, 6, 7, 8, 7, 7, 7, 7, 7, 8, 12, 9, 10, 8, 7, 9, 6, 15, 18, 18, 15, 12, 12, 12, 14, 19, 21, 21, 15, 15, 13, 15, 30, 15, 26, 15, 15, 13, 18, 18, 17, 27, 34, 15, 14, 13, 19, 17, 12, 10, 23, 23, 14, 17, 19, 15, 17, 22, 19, 13, 15, 18, 15, 18, 32, 15, 15, 18, 19, 15, 27, 13, 27, 14, 15, 15, 22, 22, 26, 11, 19, 13, 15, 18, 21, 28, 21, 18, 13, 22, 10, 10, 13, 22, 13, 22, 30, 22, 8, 13, 18, 21, 18, 21, 13, 28, 19, 22, 17, 19, 22, 15, 19, 23, 19, 26, 22, 15, 15, 26, 15, 19, 23, 30, 22, 15, 8, 22, 15, 23, 30, 15, 12, 23, 26, 17, 23, 18, 10, 25, 19, 17, 23, 15, 15, 30, 30, 13, 34, 23, 12, 23, 15, 30, 23, 23, 18, 15, 18, 30, 15, 26, 19, 30, 30, 15, 18, 13, 21, 21, 15, 13, 23, 13, 13, 22, 23, 15, 26, 15, 25, 19, 13, 23, 13, 27, 27, 15, 29, 23, 13, 23, 27, 36, 27, 29, 30, 23, 19, 10, 10, 10, 16, 21, 22, 15, 17, 23, 15, 18, 15, 18, 15, 25, 15, 17, 21, 15, 10, 34, 13, 27, 10, 15, 10, 15, 30, 25, 27, 17, 10, 21, 23, 14, 14, 13, 13, 21, 13, 27, 12, 21, 27, 13, 21, 15, 15, 17, 15, 18, 15, 12, 19, 17, 20, 13, 23, 15, 26, 13, 30, 25, 30, 21],
-    strikeLabels: ['28 Feb', '1 Mar', '2 Mar', '3 Mar', '4 Mar', '5 Mar', '6 Mar', '7 Mar', '8 Mar', '9 Mar', '10 Mar', '11 Mar', '12 Mar', '13 Mar', '14 Mar', '15 Mar', '16 Mar', '17 Mar', '18 Mar', '19 Mar', '20 Mar', '21 Mar', '22 Mar', '23 Mar', '24 Mar', '25 Mar', '28 Mar', '29 Mar', '30 Mar', '31 Mar', '1 Apr', '2 Apr', '3 Apr', '4 Apr', '5 Apr', '6 Apr', '7 Apr', '8 Apr', '9 Apr', '10 Apr', '11 Apr', '12 Apr', '13 Apr', '14 Apr', '15 Apr', '16 Apr', '17 Apr', '18 Apr', '19 Apr', '20 Apr', '21 Apr', '22 Apr', '23 Apr', '24 Apr', '25 Apr', '26 Apr', '27 Apr', '28 Apr', '29 Apr', '30 Apr', '1 May', '2 May', '3 May', '4 May', '5 May', '6 May', '7 May', '8 May', '9 May', '10 May', '11 May', '12 May', '13 May', '14 May', '15 May', '16 May', '17 May', '18 May', '19 May', '20 May', '21 May', '22 May', '23 May', '24 May', '25 May', '27 May', '28 May', '29 May', '30 May', '31 May', '1 Jun', '2 Jun', '3 Jun', '4 Jun', '5 Jun', '6 Jun', '7 Jun', '8 Jun', '9 Jun', '10 Jun', '11 Jun', '12 Jun', '13 Jun', '14 Jun', '15 Jun', '16 Jun', '17 Jun', '18 Jun', '19 Jun', '20 Jun', '21 Jun', '22 Jun', '23 Jun', '24 Jun', '25 Jun', '26 Jun', '27 Jun', '28 Jun', '29 Jun', '30 Jun', '1 Jul', '2 Jul', '3 Jul', '4 Jul', '5 Jul', '6 Jul', '7 Jul', '8 Jul', '9 Jul', '10 Jul', '11 Jul', '12 Jul', '13 Jul', '14 Jul', '15 Jul', '16 Jul', '17 Jul', '18 Jul', '19 Jul', '20 Jul', '21 Jul', '22 Jul', '23 Jul', '24 Jul', '26 Jul', '27 Jul', '28 Jul', '29 Jul', '30 Jul', '31 Jul', '1 Aug', '2 Aug', '3 Aug', '4 Aug', '5 Aug', '6 Aug', '7 Aug', '8 Aug', '9 Aug', '10 Aug', '11 Aug', '12 Aug', '13 Aug', '14 Aug', '15 Aug', '16 Aug', '17 Aug', '18 Aug', '19 Aug', '20 Aug', '21 Aug', '22 Aug', '23 Aug', '24 Aug', '25 Aug', '26 Aug', '27 Aug', '28 Aug', '29 Aug', '30 Aug', '31 Aug', '1 Sep', '2 Sep', '3 Sep', '4 Sep', '5 Sep', '6 Sep', '7 Sep', '8 Sep', '9 Sep', '10 Sep', '11 Sep', '12 Sep', '13 Sep', '14 Sep', '15 Sep', '16 Sep', '17 Sep', '18 Sep', '19 Sep', '20 Sep', '21 Sep', '22 Sep', '23 Sep', '24 Sep', '25 Sep', '26 Sep', '27 Sep', '28 Sep', '29 Sep', '30 Sep', '1 Oct', '2 Oct', '3 Oct', '4 Oct', '5 Oct', '6 Oct', '7 Oct', '8 Oct', '9 Oct', '10 Oct', '11 Oct', '12 Oct', '13 Oct', '14 Oct', '15 Oct', '16 Oct', '17 Oct', '18 Oct', '19 Oct', '20 Oct', '21 Oct', '22 Oct', '23 Oct', '24 Oct', '25 Oct', '26 Oct', '27 Oct', '28 Oct', '29 Oct', '30 Oct', '31 Oct', '1 Nov', '2 Nov', '3 Nov', '4 Nov', '5 Nov', '6 Nov', '7 Nov', '8 Nov', '9 Nov', '10 Nov', '11 Nov', '12 Nov', '13 Nov', '14 Nov', '15 Nov', '16 Nov', '17 Nov', '18 Nov', '19 Nov', '20 Nov', '21 Nov', '22 Nov', '23 Nov', '24 Nov', '25 Nov', '26 Nov', '27 Nov', '28 Nov', '29 Nov', '30 Nov', '1 Dec', '3 Dec', '4 Dec', '5 Dec', '6 Dec', '7 Dec', '8 Dec', '10 Dec', '11 Dec', '12 Dec', '13 Dec', '14 Dec'],
+    labels: ['Feb 28', 'Mar 1', 'Mar 2', 'Mar 3', 'Mar 4', 'Mar 5', 'Mar 6', 'Mar 7', 'Mar 8', 'Mar 9', 'Mar 10', 'Mar 11', 'Mar 12', 'Mar 13', 'Mar 14', 'Mar 15', 'Mar 16', 'Mar 17', 'Mar 18', 'Mar 19', 'Mar 20', 'Mar 21', 'Mar 22', 'Mar 23', 'Mar 24', 'Mar 25', 'Mar 26', 'Mar 27', 'Mar 28', 'Mar 29', 'Mar 30', 'Mar 31', 'Apr 1', 'Apr 2', 'Apr 3', 'Apr 4', 'Apr 5', 'Apr 6', 'Apr 7', 'Apr 8', 'Apr 9', 'Apr 10', 'Apr 11', 'Apr 12', 'Apr 13', 'Apr 14', 'Apr 15', 'Apr 16', 'Apr 17', 'Apr 18', 'Apr 19', 'Apr 20', 'Apr 21', 'Apr 22', 'Apr 23', 'Apr 24', 'Apr 25', 'Apr 26', 'Apr 27', 'Apr 28', 'Apr 29', 'Apr 30', 'May 1', 'May 2', 'May 3', 'May 4', 'May 5', 'May 6', 'May 7', 'May 8', 'May 9', 'May 10', 'May 11', 'May 12', 'May 13', 'May 14', 'May 15', 'May 16', 'May 17', 'May 18', 'May 19', 'May 20', 'May 21', 'May 22', 'May 23', 'May 24', 'May 25', 'May 27', 'May 28', 'May 29', 'May 30', 'May 31', 'Jun 1', 'Jun 2', 'Jun 3', 'Jun 4', 'Jun 5', 'Jun 6', 'Jun 7', 'Jun 8', 'Jun 9', 'Jun 10', 'Jun 11', 'Jun 12', 'Jun 13', 'Jun 14', 'Jun 15', 'Jun 16', 'Jun 17', 'Jun 18', 'Jun 19', 'Jun 20', 'Jun 21', 'Jun 22', 'Jun 23', 'Jun 24', 'Jun 25', 'Jun 26', 'Jun 27', 'Jun 28', 'Jun 29', 'Jun 30', 'Jul 1', 'Jul 2', 'Jul 3', 'Jul 4', 'Jul 5', 'Jul 6', 'Jul 7', 'Jul 8', 'Jul 9', 'Jul 10', 'Jul 11', 'Jul 12', 'Jul 13', 'Jul 14', 'Jul 15', 'Jul 16', 'Jul 17', 'Jul 18', 'Jul 19', 'Jul 20', 'Jul 21', 'Jul 22', 'Jul 23', 'Jul 24', 'Jul 26', 'Jul 27', 'Jul 28', 'Jul 29', 'Jul 30', 'Jul 31', 'Aug 1', 'Aug 2', 'Aug 3', 'Aug 4', 'Aug 5', 'Aug 6', 'Aug 7', 'Aug 8', 'Aug 9', 'Aug 10', 'Aug 11', 'Aug 12', 'Aug 13', 'Aug 14', 'Aug 15', 'Aug 16', 'Aug 17', 'Aug 18', 'Aug 19', 'Aug 20', 'Aug 21', 'Aug 22', 'Aug 23', 'Aug 24', 'Aug 25', 'Aug 26', 'Aug 27', 'Aug 28', 'Aug 29', 'Aug 30', 'Aug 31', 'Sep 1', 'Sep 2', 'Sep 3', 'Sep 4', 'Sep 5', 'Sep 6', 'Sep 7', 'Sep 8', 'Sep 9', 'Sep 10', 'Sep 11', 'Sep 12', 'Sep 13', 'Sep 14', 'Sep 15', 'Sep 16', 'Sep 17', 'Sep 18', 'Sep 19', 'Sep 20', 'Sep 21', 'Sep 22', 'Sep 23', 'Sep 24', 'Sep 25', 'Sep 26', 'Sep 27', 'Sep 28', 'Sep 29', 'Sep 30', 'Oct 1', 'Oct 2', 'Oct 3', 'Oct 4', 'Oct 5', 'Oct 6', 'Oct 7', 'Oct 8', 'Oct 9', 'Oct 10', 'Oct 11', 'Oct 12', 'Oct 13', 'Oct 14', 'Oct 15', 'Oct 16', 'Oct 17', 'Oct 18', 'Oct 19', 'Oct 20', 'Oct 21', 'Oct 22', 'Oct 23', 'Oct 24', 'Oct 25', 'Oct 26', 'Oct 27', 'Oct 28', 'Oct 29', 'Oct 30', 'Oct 31', 'Nov 1', 'Nov 2', 'Nov 3', 'Nov 4', 'Nov 5', 'Nov 6', 'Nov 7', 'Nov 8', 'Nov 9', 'Nov 10', 'Nov 11', 'Nov 12', 'Nov 13', 'Nov 14', 'Nov 15', 'Nov 16', 'Nov 17', 'Nov 18', 'Nov 19', 'Nov 20', 'Nov 21', 'Nov 22', 'Nov 23', 'Nov 24', 'Nov 25', 'Nov 26', 'Nov 27', 'Nov 28', 'Nov 29', 'Nov 30', 'Dec 1', 'Dec 3', 'Dec 4', 'Dec 5', 'Dec 6', 'Dec 7', 'Dec 8', 'Dec 10', 'Dec 11', 'Dec 12', 'Dec 13', 'Dec 14', 'Dec 15'],
+    brent: [73.2, 80.1, 86.4, 91.7, 94.3, 89.5, 88.0, 91.2, 94.0, 95.4, 90.3, 91.98, 95.8, 100.46, 103.14, 103.14, 106.11, 101.6, 108.52, 116.45, 106.93, 112.89, 112.89, 101.34, 103.5, 100.59, 105.61, 109.97, 109.97, 109.97, 107.9, 107.6, 101.22, 109.37, 109.03, 109.03, 109.03, 108.28, 110.47, 102.5, 95.02, 96.06, 96.06, 96.06, 101.53, 95.87, 95.34, 97.41, 89.03, 90.38, 95.42, 95.12, 94.3, 99.1, 102.92, 106, 106.23, 111.95, 111.95, 111.95, 105.43, 108.07, 111.2, 112.4, 113.49, 99.5, 97.84, 99.93, 103.61, 107.52, 107.38, 105.42, 108.31, 108.05, 110.52, 108.18, 106.87, 103.04, 98.29, 92.55, 94.46, 91.05, 96.95, 94.91, 97.56, 94.83, 94.87, 94.38, 92.75, 92.09, 92.22, 88.38, 83.03, 80.08, 80.09, 78.55, 79.66, 77.04, 76.94, 74.47, 73.43, 73.11, 73.38, 74.41, 72.02, 70.38, 71.51, 72.02, 72.6, 78.08, 78.68, 76.49, 79.1, 86.47, 85.35, 84.59, 85.97, 88.25, 90.71, 94.55, 98.46, 97.46, 90.61, 84.59, 87.89, 87.07, 88.33, 83, 81.44, 80.1, 80.32, 81.85, 84.8, 88.82, 89.01, 87.19, 87, 88.94, 91.05, 92.08, 93.82, 93.59, 90.92, 88.13, 85.07, 88.59, 88.28, 91.38, 92.29, 94.81, 97.17, 95.45, 96.7, 98.74, 100.58, 101.99, 103.88, 107.56, 107.43, 107.74, 103.63, 103.33, 101.23, 98.06, 99.12, 105.23, 105.34, 108.26, 97.41, 97.23, 100.41, 99.64, 102.58, 98.49, 101.88, 104.38, 102.92, 105.74, 104.55, 106.45, 104.04, 105.69, 108.66, 111.28, 110.84, 112.02, 114.31, 115.03, 115.92, 114.42, 110.37, 113.14, 108.62, 105.52, 102.42, 96.09, 97.48, 97.53, 89.9, 92.99, 91.87, 95.45, 95.37, 92.79, 92.27, 92.61, 90.34, 91.89, 89.12, 91.35, 90.13, 92.31, 91.9, 91.72, 93.7, 91.66, 89.44, 90.74, 90.09, 88.43, 85.37, 84.86],
+    vix: [22.1, 26.4, 28.9, 30.2, 31.8, 30.1, 29.4, 28.7, 27.6, 26.9, 25.8, 24.93, 25.72, 27.29, 27.19, 27.19, 26.13, 22.24, 23.23, 25.93, 24.82, 26.78, 26.78, 24.48, 26.77, 25.25, 27.15, 28.63, 28.63, 28.63, 30.51, 28.62, 24.23, 27.72, 23.87, 23.87, 23.87, 23.88, 25.71, 21.5, 21.23, 19.31, 19.31, 19.31, 19.23, 18, 18.36, 18.94, 17.61, 17.48, 17.48, 19.53, 18.86, 19.12, 19.64, 19.16, 18.94, 18.92, 18.92, 18.92, 17.84, 18.01, 17.1, 18.06, 17.75, 16.23, 17.48, 17.09, 18.18, 18.75, 17.86, 17.88, 18.88, 18.76, 18.01, 17.99, 17.71, 16.96, 16.63, 16.8, 16.17, 15.79, 16, 16.04, 15.99, 16.52, 15.76, 18.72, 18.15, 20.8, 21.1, 19.34, 16.33, 15.84, 16.41, 17.15, 16.91, 17.5, 19.73, 18.83, 18.01, 20.18, 18.52, 17.41, 16.69, 16.56, 15.95, 16.32, 15.83, 18.31, 16.72, 15.96, 16.42, 17.54, 16.38, 16.01, 18.06, 18.03, 17.76, 17.47, 18.14, 18.78, 17.76, 19.13, 18.35, 19.16, 17.01, 15.99, 15.62, 16.66, 15.95, 15.26, 15.44, 15.5, 15.41, 14.6, 14.53, 14.97, 15.93, 15.86, 15.15, 15.74, 15.93, 15.87, 15.71, 14.49, 14.43, 15.21, 15.87, 16.75, 15.42, 14.22, 15.06, 15.53, 16.23, 16.49, 17.19, 18.08, 17.52, 16.96, 16.08, 15.34, 14.93, 14.8, 14.18, 16.39, 15.36, 16.31, 16.18, 15.98, 16.61, 15.96, 16.31, 15.43, 15.51, 15.72, 15.21, 15.47, 15.29, 15.2, 17.48, 16.13, 18.62, 18.72, 17.47, 18.52, 19.55, 19.22, 18.23, 17.52, 17.03, 18.38, 18.8, 21.36, 18.49, 16.87, 25.75, 24.02, 19.9, 18.68, 18.2, 18.52, 20.06, 23.67, 23.6, 22.14, 29.84, 30.33, 27.5, 29.54, 26.93, 24.9, 23.55, 21.38, 21.03, 20.93, 23.26, 21.83, 20.73, 26.23, 23.25, 24.61],
+    hyg: [80.0, 79.1, 78.3, 77.8, 77.4, 77.8, 78.1, 78.5, 79.0, 79.3, 79.6, 80.1, 79.9, 79.36, 79.2, 79.2, 79.2, 79.75, 79.68, 79.4, 79.66, 78.92, 78.92, 79.53, 79.19, 79.52, 79.42, 78.9, 78.9, 78.9, 78.72, 78.82, 79.56, 79.37, 79.56, 79.56, 79.56, 79.63, 79.55, 79.9, 80.14, 80.28, 80.28, 80.28, 79.96, 80.43, 80.5, 80.34, 80.65, 80.65, 80.65, 80.65, 80.58, 80.37, 80.5, 80.37, 80.48, 80.51, 80.51, 80.51, 80.4, 80.13, 80.38, 80.06, 79.8, 79.92, 80.16, 79.86, 80.14, 79.98, 79.87, 79.91, 79.85, 79.62, 79.54, 79.35, 79.86, 79.9, 79.91, 80.18, 80.08, 80.23, 79.74, 79.84, 79.72, 79.68, 79.83, 79.57, 79.54, 79.62, 79.64, 79.94, 80.14, 80.03, 80.03, 79.73, 80.01, 79.94, 79.94, 79.87, 79.85, 79.88, 79.92, 80.01, 79.97, 79.59, 79.71, 79.78, 79.87, 79.76, 79.66, 79.75, 79.71, 79.52, 79.68, 79.81, 79.8, 79.65, 79.68, 79.65, 79.52, 79.23, 79.23, 79.27, 79.42, 79.24, 79.47, 79.48, 79.31, 79.55, 79.52, 79.46, 79.61, 79.48, 79.51, 79.61, 79.79, 79.71, 79.61, 79.53, 79.71, 79.56, 79.61, 79.7, 79.92, 79.86, 79.74, 79.74, 79.81, 79.1, 79.11, 79.21, 79.16, 79.16, 79.12, 78.98, 78.62, 78.6, 78.53, 78.38, 78.42, 78.72, 78.53, 78.68, 78.67, 78.1, 77.89, 77.86, 77.54, 77.36, 77.21, 76.9, 76.91, 76.98, 77.27, 77.18, 77.14, 77.23, 77.29, 77.09, 76.81, 77.13, 76.86, 76.83, 76.83, 76.98, 77.1, 77.05, 77.2, 77.6, 77.59, 77.58, 77.43, 76.89, 76.98, 77.52, 77.28, 77.23, 77.51, 77.18, 77.35, 76.98, 76.94, 76.73, 76.63, 76.65, 76.53, 76.33, 76.52, 76.43, 76.52, 76.52, 76.61, 76.62, 76.33, 76.39, 76.16, 76.21, 76.34, 75.95, 76.12, 76.1],
+    sp500: [6050, 5940, 5870, 5820, 5790, 5810, 5840, 5870, 5910, 6100, 6250, 6310, 6781, 6672, 6632, 6632, 6632, 6734.51, 6682.77, 6624.7, 6606.49, 6506.48, 6506.48, 6631.26, 6546.85, 6605.87, 6591.9, 6477.26, 6477.26, 6477.26, 6368.85, 6343.72, 6528.52, 6575.32, 6582.69, 6582.69, 6582.69, 6608.75, 6578.67, 6720.0, 6779.38, 6824.66, 6824.66, 6824.66, 6816.89, 6934.41, 6966.78, 7016.5, 7111.38, 7126.05, 7126.05, 7126.06, 7109.14, 7064.01, 7137.9, 7108.4, 7165.08, 7173.91, 7173.91, 7173.91, 7138.8, 7135.95, 7209.01, 7230.12, 7200.75, 7259.22, 7365.12, 7337.11, 7398.93, 7412.84, 7400.96, 7444.25, 7501.24, 7404.44, 7403.05, 7353.61, 7432.97, 7445.72, 7473.47, 7519.12, 7519.91, 7563.63, 7585.95, 7593.96, 7584.88, 7553.68, 7584.31, 7434.97, 7405.73, 7386.65, 7310.88, 7394.3, 7569.07, 7545.6, 7519.79, 7420.1, 7500.58, 7477.34, 7472.79, 7365.46, 7358.22, 7357.49, 7390.06, 7440.43, 7499.36, 7483.23, 7483.24, 7512.55, 7537.43, 7503.85, 7482.71, 7543.64, 7575.39, 7515.34, 7543.59, 7572.4, 7533.77, 7457.69, 7443.28, 7509.2, 7498.96, 7408.3, 7411.98, 7413.18, 7428.78, 7316.15, 7437.63, 7489.72, 7600.5, 7736.52, 7723.55, 7709.96, 7757.64, 7753.11, 7728.2, 7748.5, 7798.99, 7785.76, 7745.06, 7691.76, 7707.98, 7641.16, 7674.37, 7652.86, 7677.28, 7730.11, 7709.9, 7711.76, 7686.14, 7631.47, 7666.6, 7747.71, 7718.6, 7718.6, 7673.52, 7636.36, 7591.7, 7656.98, 7619.98, 7585.73, 7551.81, 7637.76, 7650.5, 7764.7, 7764.64, 7706.03, 7704.13, 7743.41, 7683.69, 7670.84, 7651.54, 7666.45, 7722.72, 7773.95, 7818.93, 7801.77, 7765.36, 7811.54, 7807.24, 7805.45, 7718.94, 7744.06, 7659.44, 7690.73, 7712.57, 7757.17, 7663.43, 7623.68, 7676.77, 7722.6, 7743.98, 7720.39, 7580.07, 7541.4, 7568.92, 7688.62, 7353.73, 7376.86, 7549.94, 7520.93, 7619.38, 7592.4, 7561.67, 7416.59, 7340.53, 7323.63, 7175.83, 6910.39, 7237.17, 7201.09, 7182.78, 7182.78, 7297.49, 7344.73, 7401.26, 7303.11, 7222.2, 7253.49, 7257.27, 7048.43, 7066.17, 6984.58],
+    taco: [45, 40, 35, 30, 26, 22, 18, 15, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 2, 2, 2, 2, 6, 7, 8, 7, 7, 7, 7, 7, 8, 12, 9, 10, 8, 7, 9, 6, 15, 18, 18, 15, 12, 12, 12, 14, 19, 21, 21, 15, 15, 13, 15, 30, 15, 26, 15, 15, 13, 18, 18, 17, 27, 34, 15, 14, 13, 19, 17, 12, 10, 23, 23, 14, 17, 19, 15, 17, 22, 19, 13, 15, 18, 15, 18, 32, 15, 15, 18, 19, 15, 27, 13, 27, 14, 15, 15, 22, 22, 26, 11, 19, 13, 15, 18, 21, 28, 21, 18, 13, 22, 10, 10, 13, 22, 13, 22, 30, 22, 8, 13, 18, 21, 18, 21, 13, 28, 19, 22, 17, 19, 22, 15, 19, 23, 19, 26, 22, 15, 15, 26, 15, 19, 23, 30, 22, 15, 8, 22, 15, 23, 30, 15, 12, 23, 26, 17, 23, 18, 10, 25, 19, 17, 23, 15, 15, 30, 30, 13, 34, 23, 12, 23, 15, 30, 23, 23, 18, 15, 18, 30, 15, 26, 19, 30, 30, 15, 18, 13, 21, 21, 15, 13, 23, 13, 13, 22, 23, 15, 26, 15, 25, 19, 13, 23, 13, 27, 27, 15, 29, 23, 13, 23, 27, 36, 27, 29, 30, 23, 19, 10, 10, 10, 16, 21, 22, 15, 17, 23, 15, 18, 15, 18, 15, 25, 15, 17, 21, 15, 10, 34, 13, 27, 10, 15, 10, 15, 30, 25, 27, 17, 10, 21, 23, 14, 14, 13, 13, 21, 13, 27, 12, 21, 27, 13, 21, 15, 15, 17, 15, 18, 15, 12, 19, 17, 20, 13, 23, 15, 26, 13, 30, 25, 30, 21, 20],
+    strikeLabels: ['28 Feb', '1 Mar', '2 Mar', '3 Mar', '4 Mar', '5 Mar', '6 Mar', '7 Mar', '8 Mar', '9 Mar', '10 Mar', '11 Mar', '12 Mar', '13 Mar', '14 Mar', '15 Mar', '16 Mar', '17 Mar', '18 Mar', '19 Mar', '20 Mar', '21 Mar', '22 Mar', '23 Mar', '24 Mar', '25 Mar', '28 Mar', '29 Mar', '30 Mar', '31 Mar', '1 Apr', '2 Apr', '3 Apr', '4 Apr', '5 Apr', '6 Apr', '7 Apr', '8 Apr', '9 Apr', '10 Apr', '11 Apr', '12 Apr', '13 Apr', '14 Apr', '15 Apr', '16 Apr', '17 Apr', '18 Apr', '19 Apr', '20 Apr', '21 Apr', '22 Apr', '23 Apr', '24 Apr', '25 Apr', '26 Apr', '27 Apr', '28 Apr', '29 Apr', '30 Apr', '1 May', '2 May', '3 May', '4 May', '5 May', '6 May', '7 May', '8 May', '9 May', '10 May', '11 May', '12 May', '13 May', '14 May', '15 May', '16 May', '17 May', '18 May', '19 May', '20 May', '21 May', '22 May', '23 May', '24 May', '25 May', '27 May', '28 May', '29 May', '30 May', '31 May', '1 Jun', '2 Jun', '3 Jun', '4 Jun', '5 Jun', '6 Jun', '7 Jun', '8 Jun', '9 Jun', '10 Jun', '11 Jun', '12 Jun', '13 Jun', '14 Jun', '15 Jun', '16 Jun', '17 Jun', '18 Jun', '19 Jun', '20 Jun', '21 Jun', '22 Jun', '23 Jun', '24 Jun', '25 Jun', '26 Jun', '27 Jun', '28 Jun', '29 Jun', '30 Jun', '1 Jul', '2 Jul', '3 Jul', '4 Jul', '5 Jul', '6 Jul', '7 Jul', '8 Jul', '9 Jul', '10 Jul', '11 Jul', '12 Jul', '13 Jul', '14 Jul', '15 Jul', '16 Jul', '17 Jul', '18 Jul', '19 Jul', '20 Jul', '21 Jul', '22 Jul', '23 Jul', '24 Jul', '26 Jul', '27 Jul', '28 Jul', '29 Jul', '30 Jul', '31 Jul', '1 Aug', '2 Aug', '3 Aug', '4 Aug', '5 Aug', '6 Aug', '7 Aug', '8 Aug', '9 Aug', '10 Aug', '11 Aug', '12 Aug', '13 Aug', '14 Aug', '15 Aug', '16 Aug', '17 Aug', '18 Aug', '19 Aug', '20 Aug', '21 Aug', '22 Aug', '23 Aug', '24 Aug', '25 Aug', '26 Aug', '27 Aug', '28 Aug', '29 Aug', '30 Aug', '31 Aug', '1 Sep', '2 Sep', '3 Sep', '4 Sep', '5 Sep', '6 Sep', '7 Sep', '8 Sep', '9 Sep', '10 Sep', '11 Sep', '12 Sep', '13 Sep', '14 Sep', '15 Sep', '16 Sep', '17 Sep', '18 Sep', '19 Sep', '20 Sep', '21 Sep', '22 Sep', '23 Sep', '24 Sep', '25 Sep', '26 Sep', '27 Sep', '28 Sep', '29 Sep', '30 Sep', '1 Oct', '2 Oct', '3 Oct', '4 Oct', '5 Oct', '6 Oct', '7 Oct', '8 Oct', '9 Oct', '10 Oct', '11 Oct', '12 Oct', '13 Oct', '14 Oct', '15 Oct', '16 Oct', '17 Oct', '18 Oct', '19 Oct', '20 Oct', '21 Oct', '22 Oct', '23 Oct', '24 Oct', '25 Oct', '26 Oct', '27 Oct', '28 Oct', '29 Oct', '30 Oct', '31 Oct', '1 Nov', '2 Nov', '3 Nov', '4 Nov', '5 Nov', '6 Nov', '7 Nov', '8 Nov', '9 Nov', '10 Nov', '11 Nov', '12 Nov', '13 Nov', '14 Nov', '15 Nov', '16 Nov', '17 Nov', '18 Nov', '19 Nov', '20 Nov', '21 Nov', '22 Nov', '23 Nov', '24 Nov', '25 Nov', '26 Nov', '27 Nov', '28 Nov', '29 Nov', '30 Nov', '1 Dec', '3 Dec', '4 Dec', '5 Dec', '6 Dec', '7 Dec', '8 Dec', '10 Dec', '11 Dec', '12 Dec', '13 Dec', '14 Dec', '15 Dec'],
     strikes: {
-      us: [500, 600, 550, 450, 400, 420, 380, 500, 480, 450, 430, 420, 490, 520, 600, 580, 620, 290, 480, 510, 500, 520, 530, 540, 550, 550, 580, 600, 580, 560, 500, 520, 480, 500, 510, 550, 600, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      us: [500, 600, 550, 450, 400, 420, 380, 500, 480, 450, 430, 420, 490, 520, 600, 580, 620, 290, 480, 510, 500, 520, 530, 540, 550, 550, 580, 600, 580, 560, 500, 520, 480, 500, 510, 550, 600, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
       iran: [200, 150, 100, 60, 40, 30, 25, 35, 30, 25, 20, 18, 35, 40, 38, 42, 45, 30, 35, 40, 50, 55, 65, 60, 55, 70, 75, 70, 65, 60, 50, 55, 50, 55, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     },
-    hormuzLabels: ['26 Feb', '27 Feb', '28 Feb', '1 Mar', '2 Mar', '3 Mar', '4 Mar', '5 Mar', '6 Mar', '7 Mar', '8 Mar', '9 Mar', '10 Mar', '11 Mar', '12 Mar', '13 Mar', '14 Mar', '15 Mar', '16 Mar', '17 Mar', '18 Mar', '19 Mar', '20 Mar', '21 Mar', '22 Mar', '23 Mar', '24 Mar', '25 Mar', '26 Mar', '27 Mar', '28 Mar', '29 Mar', '30 Mar', '31 Mar', '1 Apr', '2 Apr', '3 Apr', '4 Apr', '5 Apr', '6 Apr', '7 Apr', '8 Apr', '9 Apr', '10 Apr', '11 Apr', '12 Apr', '13 Apr', '14 Apr', '15 Apr', '16 Apr', '17 Apr', '18 Apr', '19 Apr', '20 Apr', '21 Apr', '22 Apr', '23 Apr', '24 Apr', '25 Apr', '26 Apr', '27 Apr', '28 Apr', '29 Apr', '30 Apr', '1 May', '2 May', '3 May', '4 May', '5 May', '6 May', '7 May', '8 May', '9 May', '10 May', '11 May', '12 May', '13 May', '14 May', '15 May', '16 May', '17 May', '18 May', '19 May', '20 May', '21 May', '22 May', '23 May', '24 May', '25 May', '27 May', '28 May', '29 May', '30 May', '31 May', '1 Jun', '2 Jun', '3 Jun', '4 Jun', '5 Jun', '6 Jun', '7 Jun', '8 Jun', '9 Jun', '10 Jun', '11 Jun', '12 Jun', '13 Jun', '14 Jun', '15 Jun', '16 Jun', '17 Jun', '18 Jun', '19 Jun', '20 Jun', '21 Jun', '22 Jun', '23 Jun', '24 Jun', '25 Jun', '26 Jun', '27 Jun', '28 Jun', '29 Jun', '30 Jun', '1 Jul', '2 Jul', '3 Jul', '4 Jul', '5 Jul', '6 Jul', '7 Jul', '8 Jul', '9 Jul', '10 Jul', '11 Jul', '12 Jul', '13 Jul', '14 Jul', '15 Jul', '16 Jul', '17 Jul', '18 Jul', '19 Jul', '20 Jul', '21 Jul', '22 Jul', '23 Jul', '24 Jul', '26 Jul', '27 Jul', '28 Jul', '29 Jul', '30 Jul', '31 Jul', '1 Aug', '2 Aug', '3 Aug', '4 Aug', '5 Aug', '6 Aug', '7 Aug', '8 Aug', '9 Aug', '10 Aug', '11 Aug', '12 Aug', '13 Aug', '14 Aug', '15 Aug', '16 Aug', '17 Aug', '18 Aug', '19 Aug', '20 Aug', '21 Aug', '22 Aug', '23 Aug', '24 Aug', '25 Aug', '26 Aug', '27 Aug', '28 Aug', '29 Aug', '30 Aug', '31 Aug', '1 Sep', '2 Sep', '3 Sep', '4 Sep', '5 Sep', '6 Sep', '7 Sep', '8 Sep', '9 Sep', '10 Sep', '11 Sep', '12 Sep', '13 Sep', '14 Sep', '15 Sep', '16 Sep', '17 Sep', '18 Sep', '19 Sep', '20 Sep', '21 Sep', '22 Sep', '23 Sep', '24 Sep', '25 Sep', '26 Sep', '27 Sep', '28 Sep', '29 Sep', '30 Sep', '1 Oct', '2 Oct', '3 Oct', '4 Oct', '5 Oct', '6 Oct', '7 Oct', '8 Oct', '9 Oct', '10 Oct', '11 Oct', '12 Oct', '13 Oct', '14 Oct', '15 Oct', '16 Oct', '17 Oct', '18 Oct', '19 Oct', '20 Oct', '21 Oct', '22 Oct', '23 Oct', '24 Oct', '25 Oct', '26 Oct', '27 Oct', '28 Oct', '29 Oct', '30 Oct', '31 Oct', '1 Nov', '2 Nov', '3 Nov', '4 Nov', '5 Nov', '6 Nov', '7 Nov', '8 Nov', '9 Nov', '10 Nov', '11 Nov', '12 Nov', '13 Nov', '14 Nov', '15 Nov', '16 Nov', '17 Nov', '18 Nov', '19 Nov', '20 Nov', '21 Nov', '22 Nov', '23 Nov', '24 Nov', '25 Nov', '26 Nov', '27 Nov', '28 Nov', '29 Nov', '30 Nov', '1 Dec', '3 Dec', '4 Dec', '5 Dec', '6 Dec', '7 Dec', '8 Dec', '10 Dec', '11 Dec', '12 Dec', '13 Dec', '14 Dec'],
-    hormuzTransits: [24, 24, 37, 4, 6, 5, 3, 4, 5, 5, 5, 5, 5, 2, 0, 1, 1, 1, 0, 4, 5, 4, 3, 2, 2, 2, 0, 6, 6, 8, 3, 4, 4, 5, 6, 5, 1, 4, 4, 3, 2, 5, 8, 4, 5, 5, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 33, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 25, 4, 4, 4, 15, 4, 4, 4, 115, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 10, 4, 10, 4, 14, 4, 4, 4, 6, 45, 6, 4, 7, 4, 4, 6, 4, 8, 4, 8, 4, 4, 4, 4, 9, 9, 4, 9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 4, 10, 4, 10, 7, 7, 0, 7, 4, 4, 0, 4, 4, 40, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 40, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 325, 4, 4, 4, 44, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0],
+    hormuzLabels: ['26 Feb', '27 Feb', '28 Feb', '1 Mar', '2 Mar', '3 Mar', '4 Mar', '5 Mar', '6 Mar', '7 Mar', '8 Mar', '9 Mar', '10 Mar', '11 Mar', '12 Mar', '13 Mar', '14 Mar', '15 Mar', '16 Mar', '17 Mar', '18 Mar', '19 Mar', '20 Mar', '21 Mar', '22 Mar', '23 Mar', '24 Mar', '25 Mar', '26 Mar', '27 Mar', '28 Mar', '29 Mar', '30 Mar', '31 Mar', '1 Apr', '2 Apr', '3 Apr', '4 Apr', '5 Apr', '6 Apr', '7 Apr', '8 Apr', '9 Apr', '10 Apr', '11 Apr', '12 Apr', '13 Apr', '14 Apr', '15 Apr', '16 Apr', '17 Apr', '18 Apr', '19 Apr', '20 Apr', '21 Apr', '22 Apr', '23 Apr', '24 Apr', '25 Apr', '26 Apr', '27 Apr', '28 Apr', '29 Apr', '30 Apr', '1 May', '2 May', '3 May', '4 May', '5 May', '6 May', '7 May', '8 May', '9 May', '10 May', '11 May', '12 May', '13 May', '14 May', '15 May', '16 May', '17 May', '18 May', '19 May', '20 May', '21 May', '22 May', '23 May', '24 May', '25 May', '27 May', '28 May', '29 May', '30 May', '31 May', '1 Jun', '2 Jun', '3 Jun', '4 Jun', '5 Jun', '6 Jun', '7 Jun', '8 Jun', '9 Jun', '10 Jun', '11 Jun', '12 Jun', '13 Jun', '14 Jun', '15 Jun', '16 Jun', '17 Jun', '18 Jun', '19 Jun', '20 Jun', '21 Jun', '22 Jun', '23 Jun', '24 Jun', '25 Jun', '26 Jun', '27 Jun', '28 Jun', '29 Jun', '30 Jun', '1 Jul', '2 Jul', '3 Jul', '4 Jul', '5 Jul', '6 Jul', '7 Jul', '8 Jul', '9 Jul', '10 Jul', '11 Jul', '12 Jul', '13 Jul', '14 Jul', '15 Jul', '16 Jul', '17 Jul', '18 Jul', '19 Jul', '20 Jul', '21 Jul', '22 Jul', '23 Jul', '24 Jul', '26 Jul', '27 Jul', '28 Jul', '29 Jul', '30 Jul', '31 Jul', '1 Aug', '2 Aug', '3 Aug', '4 Aug', '5 Aug', '6 Aug', '7 Aug', '8 Aug', '9 Aug', '10 Aug', '11 Aug', '12 Aug', '13 Aug', '14 Aug', '15 Aug', '16 Aug', '17 Aug', '18 Aug', '19 Aug', '20 Aug', '21 Aug', '22 Aug', '23 Aug', '24 Aug', '25 Aug', '26 Aug', '27 Aug', '28 Aug', '29 Aug', '30 Aug', '31 Aug', '1 Sep', '2 Sep', '3 Sep', '4 Sep', '5 Sep', '6 Sep', '7 Sep', '8 Sep', '9 Sep', '10 Sep', '11 Sep', '12 Sep', '13 Sep', '14 Sep', '15 Sep', '16 Sep', '17 Sep', '18 Sep', '19 Sep', '20 Sep', '21 Sep', '22 Sep', '23 Sep', '24 Sep', '25 Sep', '26 Sep', '27 Sep', '28 Sep', '29 Sep', '30 Sep', '1 Oct', '2 Oct', '3 Oct', '4 Oct', '5 Oct', '6 Oct', '7 Oct', '8 Oct', '9 Oct', '10 Oct', '11 Oct', '12 Oct', '13 Oct', '14 Oct', '15 Oct', '16 Oct', '17 Oct', '18 Oct', '19 Oct', '20 Oct', '21 Oct', '22 Oct', '23 Oct', '24 Oct', '25 Oct', '26 Oct', '27 Oct', '28 Oct', '29 Oct', '30 Oct', '31 Oct', '1 Nov', '2 Nov', '3 Nov', '4 Nov', '5 Nov', '6 Nov', '7 Nov', '8 Nov', '9 Nov', '10 Nov', '11 Nov', '12 Nov', '13 Nov', '14 Nov', '15 Nov', '16 Nov', '17 Nov', '18 Nov', '19 Nov', '20 Nov', '21 Nov', '22 Nov', '23 Nov', '24 Nov', '25 Nov', '26 Nov', '27 Nov', '28 Nov', '29 Nov', '30 Nov', '1 Dec', '3 Dec', '4 Dec', '5 Dec', '6 Dec', '7 Dec', '8 Dec', '10 Dec', '11 Dec', '12 Dec', '13 Dec', '14 Dec', '15 Dec'],
+    hormuzTransits: [24, 24, 37, 4, 6, 5, 3, 4, 5, 5, 5, 5, 5, 2, 0, 1, 1, 1, 0, 4, 5, 4, 3, 2, 2, 2, 0, 6, 6, 8, 3, 4, 4, 5, 6, 5, 1, 4, 4, 3, 2, 5, 8, 4, 5, 5, 2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 33, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 25, 4, 4, 4, 15, 4, 4, 4, 115, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 10, 4, 10, 4, 14, 4, 4, 4, 6, 45, 6, 4, 7, 4, 4, 6, 4, 8, 4, 8, 4, 4, 4, 4, 9, 9, 4, 9, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 4, 10, 4, 10, 7, 7, 0, 7, 4, 4, 0, 4, 4, 40, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 40, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 325, 4, 4, 4, 44, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 2],
     etfs: {
       ITA: {
         prices: [215, 218, 222, 226, 229, 227, 230, 233, 235, 237, 234, 236, 239, 241, 243, 243, 243, 229, 231, 230, 227, 223, 226, 221, 226, 226, 228, 216, 211, 219, 224, 222, 222, 222, 223, 223, 235, 232, 232, 232, 230, 233]
@@ -3260,6 +3260,14 @@ const DASHBOARD_DATA = {
         dubicars: 4526,
         yallamotor: 35757,
         source: 'live'
+      },
+      {
+        date: '2026-12-15',
+        day: 291,
+        dubizzle: 27739,
+        dubicars: 4526,
+        yallamotor: 35757,
+        source: 'live'
       }
     ],
     baselines: {
@@ -3280,12 +3288,12 @@ const DASHBOARD_DATA = {
         total: 35757,
         changePct: 0.0
       },
-      date: '2026-12-14',
-      day: 290
+      date: '2026-12-15',
+      day: 291
     },
     luxury: {
-      date: '2026-12-14',
-      day: 290,
+      date: '2026-12-15',
+      day: 291,
       dubizzle: 1850,
       dubicars: 1420
     },
@@ -3299,9 +3307,9 @@ const DASHBOARD_DATA = {
       route: 'Abqaiq → Yanbu (Red Sea)',
       length: '1,200 km',
       capacity: '7M bpd',
-      currentFlow: 'Status unclear; operational bypass remains available',
+      currentFlow: '~5.0–5.5M bpd available; utilization uncertain',
       preWarFlow: '2.8M bpd',
-      status: 'AVAILABLE · HOUTHI EXPOSED',
+      status: 'STRAINED · HORMUZ CLOSED',
       note: 'D42: Hormuz transits 2-4/day (DOWN from 8/day D41 after Iran briefly closed again). Pipeline bypass demand still elevated. The brief Hormuz closure demonstrates fragility — pipeline remains critical backup. Flow easing from ~6.5M peak but still well above pre-war 2.8M.'
     },
     habshanFujairah: {
@@ -3309,25 +3317,25 @@ const DASHBOARD_DATA = {
       route: 'Habshan → Fujairah (bypasses Hormuz)',
       length: '370 km',
       capacity: '1.5M bpd',
-      currentFlow: 'Status unclear; operating conditions disputed',
+      currentFlow: '~1.5–1.8M bpd available; utilization uncertain',
       preWarFlow: '0.9M bpd',
-      status: 'FRAGILE · FUJAIRAH RISK',
+      status: 'STRAINED · UAE EXPOSURE',
       note: 'D42: UAE continues to route significant volumes through Fujairah bypass. Hormuz uncertainty (Iran closed it briefly Apr 8-9) keeps ADCOP flow elevated above pre-war. Will normalize only when Hormuz fully stabilizes.'
     },
     combined: {
-      note: 'Saudi’s East-West pipeline provides a Red Sea outlet that bypasses Hormuz, while Habshan-Fujairah offers an additional UAE route, but neither substitutes fully for unrestricted Gulf shipping. Houthi attacks and reported risk near Fujairah limit confidence in both bypasses.[1][2]'
+      note: 'Saudi East-West and Habshan-Fujairah routes can provide a partial alternative to Hormuz, but their combined effective flow is materially below normal Gulf export exposure and cannot fully offset a prolonged closure. Current throughput is uncertain because security, loading, and destination constraints are changing daily.'
     }
   },
 
   // ── HOUTHI / RED SEA THREAT ─────────────────────────────────────────────────
   houthiRedSea: {
-    status: 'Elevated Houthi posture; Bab el Mandeb remains commercially usable but high-risk.',
-    lastVerifiedAttack: '24 Aug 2026 — MARAD reported Houthi missile strikes on the commercial tankers AMZAN and DAISY off Yanbu, Saudi Arabia.[7]',
+    status: 'ACTIVE ESCALATION; BAB EL-MANDEB HIGH RISK',
+    lastVerifiedAttack: '15 December 2026 — Saudi-led coalition said it intercepted and destroyed a Houthi ballistic missile launched toward Riyadh.[1][3]',
     threatLevel: 'HIGH',
     babElMandeb: {
       normalFlow: '~6M bpd oil + LNG',
       currentFlow: 'REDUCED — ceasefire easing but Houthi not party to deal',
-      note: 'The latest reported four-missile attack near Marib reinforces an active regional threat environment, although it does not by itself establish a new Bab el Mandeb shipping closure. Continued Houthi operations against Saudi infrastructure or commercial vessels would raise rerouting, insurance, and convoy risks quickly.'
+      note: 'The Bab el-Mandeb is exposed to renewed Houthi missile and drone activity as the group advances its regional posture; the latest Riyadh launch confirms active cross-border escalation.[1] Ceasefire protection is absent, so a hit on shipping or Saudi energy infrastructure could quickly raise rerouting and insurance pressure.'
     },
     houthiPosture: 'D42: CEASEFIRE DAY 2 — No new Houthi attacks. However, ceasefire is US-Iran bilateral; Lebanon and proxies explicitly excluded by Netanyahu/Vance. Houthi leader praised ceasefire but reserved right to \'defend the ummah.\' Iran may restrain proxies during Islamabad talks as good-faith gesture, but this is voluntary and reversible.',
     dualChokepoint: 'D42: Hormuz 2-4/day (DOWN from 8/day D41 — Iran closed briefly Apr 8-9 over Lebanon strikes). Bab el-Mandeb quiet. DUAL CHOKEPOINT RISK REDUCED but not eliminated. Lebanon is the trigger for both: if Netanyahu continues Beirut strikes, Iran can close Hormuz again and Houthis can resume Red Sea attacks.',
@@ -3337,8 +3345,8 @@ const DASHBOARD_DATA = {
   // ── IRAN DAILY ATTACKS ON UAE ───────────────────────────────────────────────
   iranAttacksUAE: {
     cumulative: {
-      asOf: '2026-12-14',
-      day: 290,
+      asOf: '2026-12-15',
+      day: 291,
       ballisticMissiles: {
         detected: 524,
         intercepted: 501,
@@ -3359,7 +3367,7 @@ const DASHBOARD_DATA = {
         injured: 252
       },
       interceptRate: '93.4%',
-      note: 'All attack figures frozen since ceasefire. Day 290.'
+      note: 'All attack figures frozen since ceasefire. Day 291.'
     },
     daily: [
       {
@@ -5593,14 +5601,22 @@ const DASHBOARD_DATA = {
         cruise: 0,
         drones: 0,
         note: 'Ceasefire Day 250 — zero attacks.'
+      },
+      {
+        date: '2026-12-15',
+        day: 291,
+        ballistic: 0,
+        cruise: 0,
+        drones: 0,
+        note: 'Ceasefire Day 251 — zero attacks.'
       }
     ]
   },
 
   // ── IRAN DAILY ATTACKS ON ALL NEIGHBORS ─────────────────────────────────────
   iranAttacksNeighbors: {
-    asOf: '2026-12-14',
-    day: 290,
+    asOf: '2026-12-15',
+    day: 291,
     totalProjectiles: 4850,
     countriesHit: 6,
     countries: {
@@ -5818,37 +5834,37 @@ const DASHBOARD_DATA = {
   gistBanner: {
     bullets: [
       {
-        text: '14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrated there was no military solution and urged talks.',
+        text: '15 December 2026: Iran claimed that eight tankers had struck mines in the Strait of Hormuz; the claims were disputed by the United States and were not independently verified.',
         color: 'yellow'
       },
       {
-        text: '14 Dec 2026: Houthi forces were accused of firing four ballistic missiles at Marib, Yemen.',
-        color: 'yellow'
-      },
-      {
-        text: '13-14 Dec 2026: Iran\'s Revolutionary Guard claimed five commercial tankers struck naval mines in the Strait of Hormuz; U.S. Central Command denied the claim.',
-        color: 'yellow'
-      },
-      {
-        text: 'Trump was reportedly considering a meeting with Israel’s newly appointed Prime Minister Gadi Eisenkot and weighing possible renewed US-Israeli strikes after the new Israeli government was established.',
+        text: '15 December 2026: Iran\'s navy reported three tankers immobilised after mine strikes in the Strait of Hormuz.',
         color: 'red'
       },
       {
-        text: 'Saudi Defence Minister Prince Khalid bin Salman was scheduled to meet Trump to urge de-escalation with Iran.',
+        text: '15 December 2026: The United States said it was enforcing a blockade of Iranian ports and that internationally recognised shipping routes had been cleared of mines.',
         color: 'red'
+      },
+      {
+        text: 'Trump said US strikes on Iranian energy infrastructure would be paused for five days following reported contacts with Tehran.',
+        color: 'red'
+      },
+      {
+        text: 'Iran\'s foreign ministry denied that bilateral US-Iran talks were occurring.',
+        color: 'yellow'
       }
     ],
     pills: [
       {
-        label: 'Brent $85.37',
+        label: 'Brent $84.86',
         color: 'amber'
       },
       {
-        label: 'TACO 30',
+        label: 'TACO 21',
         color: 'green'
       },
       {
-        label: 'VIX 23.25',
+        label: 'VIX 24.61',
         color: 'amber'
       },
       {
@@ -5856,8 +5872,8 @@ const DASHBOARD_DATA = {
         color: 'amber'
       },
       {
-        label: 'Hormuz CONTESTED',
-        color: 'amber'
+        label: 'Hormuz CLOSED',
+        color: 'red'
       },
       {
         label: 'CPI 3.7%',
@@ -5869,39 +5885,39 @@ const DASHBOARD_DATA = {
   // ── 2. NEWS-NOW CARDS ────────────────────────────────────────────────────────
   newsNow: [
     {
+      label: 'HORMUZ',
+      title: '15 December 2026: Iran claimed that eight tankers had struck mines in the Strait of Hormuz',
+      body: '15 December 2026: Iran claimed that eight tankers had struck mines in the Strait of Hormuz; the claims were disputed by the United States and were not independently verified.',
+      color: 'yellow'
+    },
+    {
+      label: 'HORMUZ',
+      title: '15 December 2026: Iran\'s navy reported three tankers immobilised after mine strikes in the',
+      body: '15 December 2026: Iran\'s navy reported three tankers immobilised after mine strikes in the Strait of Hormuz.',
+      color: 'yellow'
+    },
+    {
+      label: 'HORMUZ',
+      title: '15 December 2026: The United States said it was enforcing a blockade of Iranian ports and ',
+      body: '15 December 2026: The United States said it was enforcing a blockade of Iranian ports and that internationally recognised shipping routes had been cleared of mines.',
+      color: 'red'
+    },
+    {
       label: 'MILITARY',
-      title: '14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrated there w',
-      body: '14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrated there was no military solution and urged talks.',
-      color: 'yellow'
+      title: '15 December 2026: An Iranian drone attack on US forces in Kuwait was reportedly intercepte',
+      body: '15 December 2026: An Iranian drone attack on US forces in Kuwait was reportedly intercepted, with Washington rejecting Tehran\'s claims of damage.',
+      color: 'red'
     },
     {
-      label: 'CONFLICT',
-      title: '14 Dec 2026: Houthi forces were accused of firing four ballistic missiles at Marib, Yemen',
-      body: '14 Dec 2026: Houthi forces were accused of firing four ballistic missiles at Marib, Yemen.',
-      color: 'yellow'
-    },
-    {
-      label: 'HORMUZ',
-      title: '13-14 Dec 2026: Iran\'s Revolutionary Guard claimed five commercial tankers struck naval mi',
-      body: '13-14 Dec 2026: Iran\'s Revolutionary Guard claimed five commercial tankers struck naval mines in the Strait of Hormuz; U.S. Central Command denied the claim.',
-      color: 'yellow'
-    },
-    {
-      label: 'HORMUZ',
-      title: '14 Dec 2026: No AIS-visible commercial vessels were recorded crossing the Strait of Hormuz',
-      body: '14 Dec 2026: No AIS-visible commercial vessels were recorded crossing the Strait of Hormuz during the day\'s available reporting window.',
+      label: 'TALKS',
+      title: 'Trump said US strikes on Iranian energy infrastructure would be paused for five days follo',
+      body: 'Trump said US strikes on Iranian energy infrastructure would be paused for five days following reported contacts with Tehran.',
       color: 'yellow'
     },
     {
       label: 'TALKS',
-      title: 'Trump was reportedly considering a meeting with Israel’s newly appointed Prime Minister Ga',
-      body: 'Trump was reportedly considering a meeting with Israel’s newly appointed Prime Minister Gadi Eisenkot and weighing possible renewed US-Israeli strikes after the new Israeli government was established.',
-      color: 'yellow'
-    },
-    {
-      label: 'TALKS',
-      title: 'Saudi Defence Minister Prince Khalid bin Salman was scheduled to meet Trump to urge de-esc',
-      body: 'Saudi Defence Minister Prince Khalid bin Salman was scheduled to meet Trump to urge de-escalation with Iran.',
+      title: 'Iran\'s foreign ministry denied that bilateral US-Iran talks were occurring',
+      body: 'Iran\'s foreign ministry denied that bilateral US-Iran talks were occurring.',
       color: 'yellow'
     }
   ],
@@ -5909,18 +5925,11 @@ const DASHBOARD_DATA = {
   // ── 3. ANALYTICAL SIGNALS ────────────────────────────────────────────────────
   analyticalSignals: [
     {
-      label: 'Ceasefire Compliance',
-      value: 'DAY 250 ✓',
-      score: 8,
-      scoreColor: '#f59e0b',
-      detail: 'No confirmed ceasefire; Iran\'s foreign minister urged talks while the United States considered renewed strikes.'
-    },
-    {
       label: 'Diplomatic Engagement',
-      value: 'COLLAPSED',
-      score: 2,
-      scoreColor: '#ef4444',
-      detail: 'Trump was reportedly considering a meeting with Israel’s newly appointed Prime Minister Gadi Eisenkot and weighing possible renewed US-Israeli strikes after the new Israeli government was established.'
+      value: 'ACTIVE',
+      score: 6,
+      scoreColor: '#f59e0b',
+      detail: 'Trump said US strikes on Iranian energy infrastructure would be paused for five days following reported contacts with Tehran.'
     },
     {
       label: 'Rhetoric Temperature',
@@ -5933,94 +5942,94 @@ const DASHBOARD_DATA = {
 
   // ── 4. D-LIVE BOX ────────────────────────────────────────────────────────────
   dLive: {
-    label: 'D290 — CONTESTED HORMUZ, DIPLOMATIC OPENING (14 Dec 2026, Monday)',
-    brentRange: '$82–$90',
-    brentNote: 'Brent is near $85 after a sharp weekly fall as de-escalation hopes and supply-surplus expectations outweighed shipping risk.[1][2] Today’s range is biased volatile: Araghchi’s talks appeal and absent AIS crossings support downside, while renewed US-Israeli strike planning or credible tanker losses could quickly restore a risk premium.[3][4]',
-    tacoEst: '14–19',
-    tacoNote: 'TACO is biased modestly lower on Iran’s explicit talks language and Saudi-led de-escalation outreach, but remains elevated because Hormuz is contested and Washington is considering renewed strikes. Verified commercial-ship damage, mine evidence, or a confirmed strike decision would push it higher; sustained diplomatic contact and restored AIS traffic would pull it lower.',
+    label: 'D291 — HORMUZ BLOCKADE AND ESCALATION (15 Dec 2026, Tuesday)',
+    brentRange: '$108–$116',
+    brentNote: 'Brent is around $111, with prices recently falling about 3% after a vessel reportedly transited Hormuz, but the waterway remains operationally closed and contested.[5] Mine-strike claims, the US blockade, and any confirmed tanker damage could drive a rapid move above the range, while verified safe passage or a five-day strike pause could pull prices lower.',
+    tacoEst: '18–24',
+    tacoNote: 'TACO is biased higher because maritime incidents, the blockade, and the intercepted Kuwait drone attack sustain escalation risk. A confirmed mine strike or retaliatory action would push the score toward the upper end, while credible mediated talks and repeated safe shipping would lower it.',
     narrative: 'Day 42 is the most diplomatically consequential day since the war began. Islamabad talks are underway — Araghchi confirmed, Witkoff leading the US side. The ceasefire is holding on paper (attacks ZERO) but structurally fragile: Netanyahu\'s Beirut strikes killed 112+ and triggered Iran to close Hormuz briefly. Both sides claim victories that cannot coexist — Iran says enrichment continues, US says uranium removal is agreed. The 10-point plan demands are maximalist from Iran\'s side. The talks test whether any middle ground exists. Lebanon is the ticking bomb: excluded from the ceasefire by design, it\'s the vector through which the truce most likely breaks. Oil at $98 is pricing ~60% talks progress but hedging Lebanon risk.'
   },
 
   // ── 5. ANALYTICAL OUTLOOK ────────────────────────────────────────────────────
   analyticalOutlook: {
-    label: 'D290 Outlook — FRAGILE DIPLOMACY UNDER KINETIC RISK',
+    label: 'D291 Outlook — BLOCKADE WITH FRAGILE DIPLOMATIC OPENING',
     basisCards: [
       {
-        label: 'Hormuz shipping',
-        value: 'CONTESTED',
-        detail: 'No AIS-visible commercial crossing was reported during the available window, although CENTCOM says primary lanes remain clear after mine-clearing operations. The gap between operational assurances and observed traffic keeps the market sensitive to any verified incident.',
+        label: 'Hormuz access',
+        value: 'CLOSED / CONTESTED',
+        detail: 'Iran reports tanker mine strikes while the United States says primary international routes have been cleared, leaving commercial access disputed.[2][8]',
         borderColor: '#94a3b8',
         valueColor: '#94a3b8'
       },
       {
-        label: 'Iran diplomacy',
-        value: 'OPENING, NOT DEAL',
-        detail: 'Foreign Minister Araghchi says there is no military solution and urges talks, creating a diplomatic channel without evidence of reciprocal US terms. Pakistan, Qatar, Libya, and Saudi-linked outreach add pressure for de-escalation.',
-        borderColor: '#22c55e',
-        valueColor: '#22c55e'
+        label: 'Diplomacy',
+        value: 'STALLED',
+        detail: 'Washington has paused strikes on energy infrastructure for five days, but Tehran denies bilateral talks; intermediary outreach offers only a limited opening.',
+        borderColor: '#f59e0b',
+        valueColor: '#f59e0b'
       },
       {
-        label: 'US-Israel posture',
-        value: 'STRIKE OPTION LIVE',
-        detail: 'Trump is reportedly weighing renewed US-Israeli strikes while considering a meeting with Israel’s new prime minister. This preserves a high-impact escalation path despite softer oil pricing.',
-        borderColor: '#94a3b8',
-        valueColor: '#94a3b8'
+        label: 'Regional spillover',
+        value: 'ESCALATING',
+        detail: 'A Houthi missile toward Riyadh was intercepted, while reported drone activity against US forces in Kuwait widens the regional risk envelope.[1][3]',
+        borderColor: '#ef4444',
+        valueColor: '#ef4444'
       },
       {
-        label: 'Red Sea threat',
-        value: 'HIGH',
-        detail: 'Houthi forces were accused of firing four ballistic missiles at Marib, while recent maritime reporting records renewed commercial-vessel risk in the wider region. Bab el Mandeb remains exposed to rapid spillover.',
+        label: 'Energy disruption',
+        value: 'HIGH RISK',
+        detail: 'The blockade and contested mine reports threaten tanker scheduling and insurance even without verified sustained physical supply losses.',
         borderColor: '#ef4444',
         valueColor: '#ef4444'
       }
     ],
     pathProbabilities: [
       {
-        trigger: 'Araghchi’s appeal produces a sustained US-Iran contact channel without fresh attacks on shipping.',
-        name: 'Negotiation hold',
-        prob: '38%',
-        brentRange: '$80-88',
-        barWidth: '38%',
-        barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
-        nameColor: '#f59e0b',
-        drivers: 'Oil surplus expectations, Saudi de-escalation lobbying, and political incentives to avoid a new strike cycle.'
-      },
-      {
-        trigger: 'Washington authorizes a narrow strike after a verified tanker loss, mine incident, or Iranian attack.',
-        name: 'Limited US strike',
-        prob: '32%',
-        brentRange: '$88-102',
-        barWidth: '32%',
+        trigger: 'No confirmed large-scale tanker loss and continued enforcement of cleared shipping corridors.',
+        name: 'Managed blockade',
+        prob: '40%',
+        brentRange: '$108-118',
+        barWidth: '40%',
         barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
         nameColor: '#ef4444',
-        drivers: 'Contested Hormuz, Israeli pressure, and the need to restore deterrence without pursuing a broader campaign.'
+        drivers: 'US strike pause, intermediary diplomacy, and market preference for treating mine claims as disputed.'
       },
       {
-        trigger: 'Multiple verified tanker attacks or prolonged closure-like conditions emerge in Hormuz.',
-        name: 'Maritime escalation',
+        trigger: 'A verified tanker mine strike, US casualty, or expanded Iranian attack on maritime or Gulf targets.',
+        name: 'Limited escalation',
+        prob: '35%',
+        brentRange: '$115-130',
+        barWidth: '35%',
+        barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
+        nameColor: '#ef4444',
+        drivers: 'Retaliation pressure, Hormuz denial, and Houthi or militia spillover.'
+      },
+      {
+        trigger: 'Qatar, Saudi Arabia, or Oman secures a public reciprocal de-escalation arrangement.',
+        name: 'Negotiated pause',
         prob: '20%',
-        brentRange: '$98-120',
+        brentRange: '$98-110',
         barWidth: '20%',
         barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
-        nameColor: '#ef4444',
-        drivers: 'Insurance withdrawal, convoying, retaliatory strikes, and a sharp deterioration in observed vessel flows.'
+        nameColor: '#f59e0b',
+        drivers: 'Five-day energy-strike pause, Iranian nuclear flexibility, and pressure to restore exports.'
       },
       {
-        trigger: 'US, Iran, and regional intermediaries announce verifiable military and shipping deconfliction measures.',
-        name: 'Broader de-escalation',
-        prob: '10%',
-        brentRange: '$75-84',
-        barWidth: '10%',
+        trigger: 'Direct US-Iran exchanges cause sustained closure or major damage to Gulf energy infrastructure.',
+        name: 'Regional escalation',
+        prob: '5%',
+        brentRange: '$130-150',
+        barWidth: '5%',
         barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
         nameColor: '#ef4444',
-        drivers: 'Restored AIS traffic, reduced Houthi activity, and credible guarantees against renewed strikes.'
+        drivers: 'Command miscalculation, mining expansion, and allied attacks across multiple fronts.'
       }
     ],
     supplyDisruption: {
-      current: 'Operationally contested; lanes reported clear but traffic effectively absent in the available window.',
-      risk: 'Near-term physical disruption remains moderate-to-high because claims of five mined tankers are disputed, yet the absence of observed crossings shows that perceived risk is already constraining flows. A single independently verified tanker loss could convert precautionary disruption into a material outage.',
+      current: 'Hormuz closed; bypasses remain insufficient',
+      risk: 'Physical supply losses are not yet independently established, but contested mine reports and the US blockade can delay cargoes, raise freight costs, and amplify prompt Brent volatility. The main risk is a transition from navigational uncertainty to sustained tanker exclusion.',
       hormuz: '2-4 transits/day (down from 8/day D41 — Iran closed briefly over Lebanon)',
-      watchpoint: 'Independent confirmation of tanker damage, mine clearance, or renewed AIS-visible crossings over the next 48 hours.'
+      watchpoint: 'Independent confirmation of tanker damage and whether any commercial convoy completes passage within 48 hours.'
     },
     tacoTrajectory: 'TACO HOLDING at 18 — waiting for Islamabad outcome. If framework → 22-25. If stall → 16-18. If collapse → 5-8. Lebanon is the swing variable.',
     disclaimer: 'Forecast based on open-source intelligence and market data. Not investment advice.'
@@ -6029,29 +6038,29 @@ const DASHBOARD_DATA = {
   // ── 6. KEY TRIGGERS ──────────────────────────────────────────────────────────
   keyTriggers: [
     {
-      title: '14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrat',
+      title: '15 December 2026: Iran claimed that eight tankers had struck mines in the Strait',
       titleColor: '#f59e0b',
-      body: '14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrated there was no military solution and urged talks.'
+      body: '15 December 2026: Iran claimed that eight tankers had struck mines in the Strait of Hormuz; the claims were disputed by the United States and were not independently verified.'
     },
     {
-      title: '14 Dec 2026: Houthi forces were accused of firing four ballistic missiles at Mar',
+      title: '15 December 2026: Iran\'s navy reported three tankers immobilised after mine stri',
       titleColor: '#f59e0b',
-      body: '14 Dec 2026: Houthi forces were accused of firing four ballistic missiles at Marib, Yemen.'
+      body: '15 December 2026: Iran\'s navy reported three tankers immobilised after mine strikes in the Strait of Hormuz.'
     },
     {
-      title: '13-14 Dec 2026: Iran\'s Revolutionary Guard claimed five commercial tankers struc',
-      titleColor: '#f59e0b',
-      body: '13-14 Dec 2026: Iran\'s Revolutionary Guard claimed five commercial tankers struck naval mines in the Strait of Hormuz; U.S. Central Command denied the claim.'
-    },
-    {
-      title: 'Ceasefire Status (Day 290)',
-      titleColor: '#f59e0b',
-      body: 'No confirmed ceasefire; Iran\'s foreign minister urged talks while the United States considered renewed strikes.'
+      title: '15 December 2026: The United States said it was enforcing a blockade of Iranian ',
+      titleColor: '#ef4444',
+      body: '15 December 2026: The United States said it was enforcing a blockade of Iranian ports and that internationally recognised shipping routes had been cleared of mines.'
     },
     {
       title: 'Hormuz Passage',
       titleColor: '#22c55e',
-      body: 'Status: contested. Daily transits: 0.'
+      body: 'Status: closed. Daily transits: 2.'
+    },
+    {
+      title: 'Diplomatic Outlook',
+      titleColor: '#f59e0b',
+      body: 'Trump said US strikes on Iranian energy infrastructure would be paused for five days following reported contacts with Tehran.. Iran\'s foreign ministry denied that bilateral US-Iran talks were occurring.. Iran reportedly asked Qatar, Saudi Arabia, and Oman to press Washington and Israel toward an immediate ceasefire, offering flexibility in nuclear negotiations.'
     }
   ],
 
@@ -6062,20 +6071,20 @@ const DASHBOARD_DATA = {
       badgeColor: '#22c55e',
       sections: [
         {
-          title: 'Diplomatic Status — Day 290',
-          items: ['No confirmed ceasefire; Iran\'s foreign minister urged talks while the United States considered renewed strikes.']
+          title: 'Diplomatic Status — Day 291',
+          items: ['No clear progress in peace talks; the United States is enforcing a blockade of Iranian ports, while Iran has ordered attacks on US ships approaching within a specified distance.']
         },
         {
-          title: 'Trump was reportedly considering a meeting with Israel’s newly appointed Prime M',
-          items: ['Trump was reportedly considering a meeting with Israel’s newly appointed Prime Minister Gadi Eisenkot and weighing possible renewed US-Israeli strikes after the new Israeli government was established.']
+          title: 'Trump said US strikes on Iranian energy infrastructure would be paused for five ',
+          items: ['Trump said US strikes on Iranian energy infrastructure would be paused for five days following reported contacts with Tehran.']
         },
         {
-          title: 'Saudi Defence Minister Prince Khalid bin Salman was scheduled to meet Trump to u',
-          items: ['Saudi Defence Minister Prince Khalid bin Salman was scheduled to meet Trump to urge de-escalation with Iran.']
+          title: 'Iran\'s foreign ministry denied that bilateral US-Iran talks were occurring',
+          items: ['Iran\'s foreign ministry denied that bilateral US-Iran talks were occurring.']
         },
         {
-          title: 'Libya backed mediation efforts involving Pakistan and Qatar',
-          items: ['Libya backed mediation efforts involving Pakistan and Qatar.']
+          title: 'Iran reportedly asked Qatar, Saudi Arabia, and Oman to press Washington and Isra',
+          items: ['Iran reportedly asked Qatar, Saudi Arabia, and Oman to press Washington and Israel toward an immediate ceasefire, offering flexibility in nuclear negotiations.']
         }
       ],
       sources: [
@@ -6094,16 +6103,12 @@ const DASHBOARD_DATA = {
       ]
     },
     military: {
-      badge: 'CEASEFIRE',
-      badgeColor: '#22c55e',
+      badge: 'ACTIVE',
+      badgeColor: '#ef4444',
       sections: [
         {
-          title: '14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrat',
-          items: ['14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrated there was no military solution and urged talks.']
-        },
-        {
-          title: '14 Dec 2026: Houthi forces were accused of firing four ballistic missiles at Mar',
-          items: ['14 Dec 2026: Houthi forces were accused of firing four ballistic missiles at Marib, Yemen.']
+          title: '15 December 2026: Iran\'s navy reported three tankers immobilised after mine stri',
+          items: ['15 December 2026: Iran\'s navy reported three tankers immobilised after mine strikes in the Strait of Hormuz.']
         }
       ],
       sources: [
@@ -6122,12 +6127,12 @@ const DASHBOARD_DATA = {
       ]
     },
     energy: {
-      badge: 'CONTESTED',
+      badge: 'CLOSED',
       badgeColor: '#22c55e',
       sections: [
         {
-          title: 'Energy & Shipping — Day 290',
-          items: ['Hormuz status: CONTESTED', 'Daily transits: N/A']
+          title: 'Energy & Shipping — Day 291',
+          items: ['Hormuz status: CLOSED', 'Daily transits: 2']
         }
       ],
       sources: [
@@ -6153,37 +6158,37 @@ const DASHBOARD_DATA = {
     catalysts: [
       {
         rank: '1',
-        title: '14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrat',
+        title: '15 December 2026: Iran claimed that eight tankers had struck mines in the Strait',
         outcomeLabel: 'ESCALATION vs DE-ESCALATION',
-        body: '14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrated there was no military solution and urged talks.',
+        body: '15 December 2026: Iran claimed that eight tankers had struck mines in the Strait of Hormuz; the claims were disputed by the United States and were not independently verified.',
         color: 'yellow'
       },
       {
         rank: '2',
-        title: '14 Dec 2026: Houthi forces were accused of firing four ballistic missiles at Mar',
+        title: '15 December 2026: Iran\'s navy reported three tankers immobilised after mine stri',
         outcomeLabel: 'ESCALATION vs DE-ESCALATION',
-        body: '14 Dec 2026: Houthi forces were accused of firing four ballistic missiles at Marib, Yemen.',
+        body: '15 December 2026: Iran\'s navy reported three tankers immobilised after mine strikes in the Strait of Hormuz.',
         color: 'yellow'
       },
       {
         rank: '3',
         title: 'Ceasefire Compliance',
         outcomeLabel: 'HOLD vs COLLAPSE',
-        body: 'No confirmed ceasefire; Iran\'s foreign minister urged talks while the United States considered renewed strikes.',
+        body: 'No clear progress in peace talks; the United States is enforcing a blockade of Iranian ports, while Iran has ordered attacks on US ships approaching within a specified distance.',
         color: 'yellow'
       },
       {
         rank: '4',
         title: 'Hormuz Passage',
         outcomeLabel: 'OPEN vs BLOCKADE',
-        body: 'Current status: CONTESTED. Transits: 0/day.',
+        body: 'Current status: CLOSED. Transits: 2/day.',
         color: 'green'
       },
       {
         rank: '5',
         title: 'Diplomatic Track',
         outcomeLabel: 'RESUME vs STALL',
-        body: 'Trump was reportedly considering a meeting with Israel’s newly appointed Prime Minister Gadi Eisenkot and weighing possible renewed US-Israeli strikes after the new Israeli government was established.. Saudi Defence Minister Prince Khalid bin Salman was scheduled to meet Trump to urge de-escalation with Iran.',
+        body: 'Trump said US strikes on Iranian energy infrastructure would be paused for five days following reported contacts with Tehran.. Iran\'s foreign ministry denied that bilateral US-Iran talks were occurring.',
         color: 'yellow'
       }
     ]
@@ -9447,6 +9452,13 @@ const DASHBOARD_DATA = {
         text: 'Said that whether Israel resumes strikes on Iran is up to Israel, declining to say whether it should do so or whether the United States would participate.',
         tag: 'US',
         escalation: 5
+      },
+      {
+        date: '2026-12-15',
+        speaker: 'Trump',
+        text: 'Said that after conversations with Tehran about a full resolution of hostilities, US attacks on Iranian energy infrastructure would be postponed for five days; urged backing off and beginning serious dialogue.',
+        tag: 'US',
+        escalation: 5
       }
     ],
     patterns: [
@@ -9496,13 +9508,13 @@ const DASHBOARD_DATA = {
       m6: '$92.50',
       m12: '$85.00',
       commentary: 'Backwardation steep at $16.53 (M1-M12). M1 at $101.53 — rallying as ceasefire fragility reprices near-term risk. M6 at ~$92.50 implies markets expect normalization. M12 at ~$85 implies long-term peace pricing but still above pre-war.',
-      note: 'The recent Brent selloff and expectations of rising Gulf exports point to a softer or flatter curve rather than an acute scarcity structure.[2][3] Any confirmed Hormuz closure signal would rapidly reintroduce backwardation and front-month strength.'
+      note: 'The prompt market is likely in backwardation, reflecting immediate scarcity and shipping risk rather than a settled long-term shortage. Any verified reopening would flatten the curve quickly; confirmed physical disruption would steepen prompt premiums.'
     },
     riskReversal: {
       oneMonth: '+3.8',
       threeMonth: '+2.9',
       commentary: 'Risk reversal still call-skewed — upside oil risk exceeds downside. 1-month at +3.8 (down from +5.2 pre-ceasefire peak but UP from +2.8 on ceasefire day). Lebanon-driven Hormuz closure repriced upside risk. Market paying for upside protection again.',
-      note: 'Options skew is likely retaining a call-side geopolitical premium despite lower spot prices, reflecting asymmetric upside from tanker or strike escalation. The premium should compress only with verified shipping normalization and durable talks.'
+      note: 'Options skew is likely tilted toward upside Brent protection as traders pay for blockade and tanker-tail risk. The skew would reverse only after independently verified safe passage and reciprocal military restraint.'
     },
     cdsSpreads: [
       {
@@ -9511,7 +9523,7 @@ const DASHBOARD_DATA = {
         preWar: '450 bps',
         change: '+1,650 bps',
         signal: 'Tightening from 2,950 peak — ceasefire improving sovereign risk but still extreme',
-        note: 'Regional sovereign and quasi-sovereign spreads are likely wider than pre-crisis norms because Hormuz and Red Sea risks remain unresolved, although falling oil prices and diplomatic activity may have capped the latest widening. No reliable current spread print is available.'
+        note: 'Regional sovereign and quasi-sovereign spreads should remain wider as maritime security, fiscal risk, and infrastructure exposure rise. Market pricing is likely most sensitive to Saudi, UAE, and Gulf transport vulnerability.'
       },
       {
         country: 'UAE',
@@ -9548,14 +9560,14 @@ const DASHBOARD_DATA = {
       wtiNetLong: '185,000 contracts (↓ from 235,000 pre-ceasefire)',
       brentNetLong: '195,000 contracts (↓ from 265,000 pre-ceasefire)',
       commentary: 'Massive speculative deleveraging since ceasefire. WTI net long down ~50K contracts, Brent down ~70K. Managed money exiting war-trade positions. Remaining longs are structural, not speculative. If ceasefire collapses, repositioning would create explosive upside move. Current positioning = healthy for sustained recovery.',
-      note: 'Current speculative positioning is not confidently available. The sharp weekly oil decline suggests recent risk length has been reduced, leaving positioning vulnerable to a renewed upside squeeze after any verified attack.'
+      note: 'Current speculative positioning cannot be confidently verified here; directional exposure is likely volatile as traders balance elevated prompt risk against the possibility of a short diplomatic pause.'
     },
     brentWtiSpread: {
-      current: '+$8.44',
+      current: '+$7.74',
       preWar: '+$3.50',
-      widening: '+$4.94 widening',
-      brentPrice: '$85.37',
-      wtiPrice: '$76.93',
+      widening: '+$4.24 widening',
+      brentPrice: '$84.86',
+      wtiPrice: '$77.12',
       commentary: 'WTI premium at $2.64 — Brent $101.53 vs WTI $104.17. Spread widening as ceasefire fragility reprices US supply premium. Pre-war spread was +$3.50 (Brent premium). Inversion persists — US-specific supply disruption pricing.'
     },
     optionsIntelligence: {
@@ -9592,17 +9604,17 @@ const DASHBOARD_DATA = {
         }
       ],
       bottomLine: 'Options market is hedging BOTH directions but tilted to upside risk. The ceasefire compressed IV but Lebanon-driven Hormuz re-closure rebuilt the right tail. Market message: ceasefire is priced, but collapse isn\'t ruled out.',
-      note: 'Implied volatility remains elevated relative to ordinary oil-market conditions, with event risk concentrated in the front end. Volatility should stay two-sided while shipping data conflict with official claims and strike deliberations remain live.'
+      note: 'Implied volatility remains in a high, event-driven regime, with the largest premium concentrated in near-dated Brent and maritime-risk hedges. Five-day strike restraint may compress volatility briefly, but mine or tanker confirmation would restore the spike.'
     }
   },
 
   // ── 11. OPERATIONS ───────────────────────────────────────────────────────────
   operations: {
-    badge: 'CEASEFIRE · DAY 250 — NEGOTIATIONS',
+    badge: 'NEGOTIATIONS',
     kpis: [
       {
         label: 'Vessels Hit',
-        value: '5',
+        value: '8',
         delta: 'Attacked/sunk',
         note: 'Cumulative',
         color: 'red'
@@ -9610,33 +9622,26 @@ const DASHBOARD_DATA = {
     ],
     indicators: [
       {
-        indicator: 'Ceasefire status',
-        value: 'HOLDING',
-        dir: '↑',
-        dirClass: 'ind-up',
-        notes: 'No confirmed ceasefire; Iran\'s foreign minister urged talks while the United States considered renewed strikes.'
-      },
-      {
         indicator: 'Hormuz transit',
-        value: 'CONTESTED',
+        value: 'CLOSED',
         dir: '↓',
         dirClass: 'ind-down',
-        notes: 'Daily transits: 0'
+        notes: 'Daily transits: 2'
       },
       {
         indicator: 'Houthi attacks (24h)',
-        value: '4',
+        value: '2',
         dir: '↑',
         dirClass: 'ind-down',
         notes: 'Bab el Mandeb / Red Sea threat indicator'
       }
     ],
     pipeline: {
-      petrolineValue: 'Status unclear; operational bypass remains available',
-      petrolineStatus: 'AVAILABLE · HOUTHI EXPOSED',
+      petrolineValue: '~5.0–5.5M bpd available; utilization uncertain',
+      petrolineStatus: 'STRAINED · HORMUZ CLOSED',
       petrolineDetail: 'D42: Hormuz transits 2-4/day (DOWN from 8/day D41 after Iran briefly closed again). Pipeline bypass demand still elevated. The brief Hormuz closure demonstrates fragility — pipeline remains critical backup. Flow easing from ~6.5M peak but still well above pre-war 2.8M.',
-      adcopValue: 'Status unclear; operating conditions disputed',
-      adcopStatus: 'FRAGILE · FUJAIRAH RISK',
+      adcopValue: '~1.5–1.8M bpd available; utilization uncertain',
+      adcopStatus: 'STRAINED · UAE EXPOSURE',
       adcopDetail: 'D42: UAE continues to route significant volumes through Fujairah bypass. Hormuz uncertainty (Iran closed it briefly Apr 8-9) keeps ADCOP flow elevated above pre-war. Will normalize only when Hormuz fully stabilizes.'
     },
     uaeAttackSummary: {
@@ -9654,11 +9659,18 @@ const DASHBOARD_DATA = {
     },
     iranNeighbors: [
       {
-        country: 'Yemen',
+        country: 'Kuwait',
         missiles: '—',
         drones: '—',
         total: '—',
-        notes: 'Hit during conflict (cumulative: 4 projectiles across all neighbors)'
+        notes: 'Hit during conflict (cumulative: 0 projectiles across all neighbors)'
+      },
+      {
+        country: 'Saudi Arabia',
+        missiles: '—',
+        drones: '—',
+        total: '—',
+        notes: 'Hit during conflict (cumulative: 0 projectiles across all neighbors)'
       }
     ]
   }
@@ -9672,8 +9684,8 @@ const DASHBOARD_DATA = {
         keyInsight: 'At Day 42, first face-to-face talks. Korean War ceasefire at D38, first talks at D43 (Kaesong) — remarkably similar timeline. 2006 Lebanon War: UNSCR 1701 at Day 34 required Lebanon inclusion. In 4/5 analogous conflicts where initial ceasefire talks featured incompatible demands, the ceasefire survived the first round in 68% of cases. Base rate for Brent exceeding $105 within 7 days given current $98 and Hormuz fragility: 32%. Polymarket at 100% ceasefire is overconfident — historical base rate for 2-week ceasefire surviving: 57%.',
         signals: [
           {
-            text: 'Sharp oil risk-premium compression usually favors a near-term negotiation hold, but unresolved shipping disruptions leave an elevated tail risk of reversal.',
-            color: '#f59e0b'
+            text: 'High-intensity maritime confrontations usually produce clustered follow-on incidents before durable de-escalation, favoring continued near-term escalation risk.',
+            color: '#ef4444'
           }
         ],
         sevenDayPrediction: 'Based on 5 analogous conflict ceasefires, the base rate for this ceasefire surviving through Apr 17 is 57%. The Islamabad talks most closely mirror Kaesong (July 1951) — initial talks produced no framework but both sides maintained the ceasefire for 3 months. Brent likely range-trades $94-104 with Lebanon as the exogenous shock variable. TACO rises to 20-22 if talks produce any framework, holds 16-18 if stalemate.'
@@ -9683,7 +9695,7 @@ const DASHBOARD_DATA = {
         keyInsight: 'The dominant feedback loop has SHIFTED from the oil-politics spiral (D1-D39) to a new DIPLOMACY-SPOILER loop: Islamabad talks progress → market relief → Lebanon escalation by Netanyahu → Iran Hormuz response → talks disruption → market anxiety. Netanyahu is the spoiler player — his payoff function diverges from the US-Iran cooperative game. The Chicken game over Hormuz has evolved: Iran uses brief closures as calibrated signals (not full blockade) to punish Lebanon exclusion without killing the ceasefire.',
         signals: [
           {
-            text: 'Each side can gain leverage by threatening escalation while privately testing talks, creating a brinkmanship loop in which one maritime incident can dominate cooperation incentives.',
+            text: 'The blockade and mine claims create a retaliation loop in which each side can interpret defensive shipping actions as offensive escalation.',
             color: '#ef4444'
           }
         ],
@@ -9694,7 +9706,7 @@ const DASHBOARD_DATA = {
         keyInsight: 'The knife-edge variable has SHIFTED from Hormuz transit (D41) to LEBANON ESCALATION TEMPO. Netanyahu\'s Beirut strikes killed 112 — if this intensity continues (or increases), Iran\'s restraint breaks and the ceasefire collapses. The sensitivity is extreme: a single high-casualty Beirut strike during Islamabad talks could cause Iran to walk out + close Hormuz. The talks themselves are NOT the knife-edge — both sides want to be seen negotiating. Lebanon is the exogenous shock that bifurcates all scenarios.',
         signals: [
           {
-            text: 'A disputed mine claim becoming independently verified, or a strike on a major bypass route, would represent a nonlinear regime shift for prices and force posture.',
+            text: 'A single confirmed tanker loss, US casualty, or misidentified maritime contact could abruptly shift the system from contested access to open regional escalation.',
             color: '#ef4444'
           }
         ],
@@ -9705,7 +9717,7 @@ const DASHBOARD_DATA = {
         keyInsight: 'Emergent pattern: CEASEFIRE-ERA MARKET DIVERGENCE. Dubizzle listings UP (+193), DubiCars DOWN (-535) — first time these platforms have diverged since the war began. This micro-signal suggests ground-level actors are confused about direction: some re-listing (optimism), others delisting (deals completed or withdrawn). The macro pattern is STABLE: oil at $98, VIX at 21, S&P at 6783 — markets in a narrow band. System complexity is DECREASING — fewer actors, fewer fronts, narrower price ranges. But Lebanon is an anti-complexity injection: it adds a non-linear variable that resists the simplification trend.',
         signals: [
           {
-            text: 'Diplomatic mediation, shipping insurers, naval clearance, and regional pipeline operators are interacting as one system, so improved official messaging may not restore flows without observable vessel movement.',
+            text: 'US enforcement, Iranian naval claims, Houthi pressure, and mediator diplomacy are interacting across energy, military, and insurance networks rather than in a single front.',
             color: '#f59e0b'
           }
         ],
@@ -10179,38 +10191,38 @@ const DASHBOARD_DATA = {
       steps: [
         {
           label: 'Oil Price Increase',
-          value: '+16.6%',
-          detail: '$85.37 vs $73.20 baseline',
+          value: '+15.9%',
+          detail: '$84.86 vs $73.20 baseline',
           color: '#f59e0b'
         },
         {
           label: 'Energy CPI Impact',
-          value: '+3.82%',
+          value: '+3.66%',
           detail: 'Fed passthrough coefficient: 0.23',
           color: '#f59e0b'
         },
         {
           label: 'Headline Direct',
-          value: '+0.27pp',
+          value: '+0.26pp',
           detail: 'BLS energy weight: 7%',
           color: '#f59e0b'
         },
         {
           label: 'With Second-Round',
-          value: '+0.49pp',
+          value: '+0.48pp',
           detail: '×1.27 multiplier + 0.15pp food',
           color: '#f59e0b'
         },
         {
           label: 'Estimated CPI',
           value: '2.9%',
-          detail: '2.4% baseline + 0.49pp war premium',
+          detail: '2.4% baseline + 0.48pp war premium',
           color: '#f59e0b'
         }
       ],
       result: {
         headline: '~2.9%',
-        explanation: 'Brent at $85.37 (+16.6% vs pre-war baseline). Oil-to-CPI passthrough model estimates headline CPI at ~2.9% (war premium +0.49pp over 2.4% baseline).'
+        explanation: 'Brent at $84.86 (+15.9% vs pre-war baseline). Oil-to-CPI passthrough model estimates headline CPI at ~2.9% (war premium +0.48pp over 2.4% baseline).'
       },
       methodology: 'Dallas Fed elasticity (10% oil → +0.23% energy CPI) × BLS energy weight (7%) × second-round multiplier (1.27) + food acceleration (0.15pp). Source: FEDS Notes 2024, Dallas Fed Working Paper 2023.'
     },
@@ -10249,13 +10261,13 @@ const DASHBOARD_DATA = {
         {
           label: 'Fed Funds Rate',
           value: '4.00-4.25%',
-          detail: 'raised rates by 25 basis points',
+          detail: 'raised rates by 0.25 percentage point',
           color: '#f59e0b'
         },
         {
           label: 'Next FOMC',
           value: 'January 26-27, 2027',
-          detail: 'November inflation showed elevated energy inflation, with energy prices up 13.9% year over year, while core inflation was 2.9%. Available results do not provide verified commentary specifically attrib',
+          detail: 'Available results do not provide CME FedWatch probabilities or verified commentary linking November inflation data to an Iran-war oil-price shock. November energy CPI fell 4.6% month over month, while',
           color: '#f59e0b'
         },
         {
@@ -10374,12 +10386,12 @@ const DASHBOARD_DATA = {
 
   ceasefireAnalytics: {
     meta: {
-      badge: 'CEASEFIRE DAY 250',
+      badge: 'DAY 291',
       asOf: '2026-04-10T05:42:00+08:00',
-      day: 290,
-      tacoScore: 21,
+      day: 291,
+      tacoScore: 20,
       polyCeasefire: 100,
-      headline: '14 Dec 2026: Iran\'s Foreign Minister Abbas Araghchi said the conflict demonstrated there was no military solution and urged talks.'
+      headline: '15 December 2026: Iran claimed that eight tankers had struck mines in the Strait of Hormuz; the claims were disputed by the United States and were not independently verified.'
     },
     usDemands: [
       {
@@ -10750,8 +10762,8 @@ const DASHBOARD_DATA = {
         us: 0,
         iran: 1
       },
-      currentDay: 'DAY 250',
-      status: 'No confirmed ceasefire; Iran\'s foreign minister urged talks while the United States considered renewed strikes.'
+      currentDay: 'DAY 251',
+      status: 'No clear progress in peace talks; the United States is enforcing a blockade of Iranian ports, while Iran has ordered attacks on US ships approaching within a specified distance.'
     },
     compromiseZone: {
       headline: 'Narrow but Real: A JCPOA-Plus Framework Exists If Both Sides Accept Asymmetric Concessions',
@@ -10840,7 +10852,7 @@ const DASHBOARD_DATA = {
           marketImpact: 'Brent exceeds $150. Global oil supply disrupted by 15–20%. VIX above 50. S&P drops 20–30%. Gold above $3,200. Global recession. Potential disruption to 30% of world oil transit through Hormuz.'
         }
       ],
-      note: 'A plausible compromise would pair Iranian limits on attacks against commercial shipping and regional targets with US restraint on renewed strikes, phased sanctions relief, and monitored maritime deconfliction. Neither side currently appears positioned for unconditional concessions, so an interim channel or limited pause is more realistic than a final settlement.'
+      note: 'A workable compromise could pair a monitored pause in US strikes and blockade enforcement with Iranian cessation of mine-laying, attacks on approaching US ships, and attacks through aligned groups. Nuclear flexibility and supervised maritime deconfliction could provide Tehran face-saving while giving Washington verifiable security guarantees.'
     },
     chinaFactor: {
       headline: 'Beijing Calculates: 50% Tariff Pain vs. Strategic Foothold in Iran — Revealed Preference Is to Absorb and Delay',
@@ -10883,7 +10895,7 @@ const DASHBOARD_DATA = {
           brent_impact: 'Brent spikes to $105–115 on dual-crisis risk premium. Global trade disruption amplifies energy cost pass-through. Recession probability increases to 35–40%. Markets price in multi-front economic conflict.'
         }
       ],
-      note: 'China’s leverage is concentrated in Iranian oil purchases, sanctions enforcement, and diplomatic influence over Tehran rather than direct control of Hormuz. Tighter US pressure on Iranian oil flows to China raises Beijing’s incentive to support a managed reopening while also increasing friction over tariffs, sanctions, and energy security.[2]'
+      note: 'China’s leverage is strongest through oil demand, commercial shipping relationships, and its ability to support or dilute sanctions enforcement, but no concrete Chinese mediation role is established in the current brief. Any tariff, sanctions, or oil-purchase signal from Beijing could materially affect Iran’s revenue options and Brent’s medium-term risk premium.'
     },
     violationImpact: [
       {
@@ -10892,7 +10904,7 @@ const DASHBOARD_DATA = {
         ceasefireRisk: 'High',
         riskColor: '#ef4444',
         demandAffected: 'Iran #10 (all fronts ceasefire) — BLOCKED; also destabilizes US #8 (energy infrastructure) and US #9 (Hormuz) through reactive Iranian escalation',
-        note: 'A new ceasefire violation would likely lift Brent and shipping insurance immediately, widen regional risk spreads, and raise the probability of retaliatory strikes. Militarily, the most dangerous pathway is a commercial-vessel incident or port attack that forces Washington and Tehran to abandon calibrated signaling for broader action.'
+        note: 'A verified ceasefire violation would likely trigger an immediate Brent and freight-risk spike, tighter insurance, and rapid military reprisal planning. A tanker loss or US casualty could end the strike pause and expand operations; a minor or disputed incident would produce volatility but leave room for mediated containment.'
       },
       {
         violation: 'Drone incursion into Iranian airspace (US/Israeli origin)',
@@ -10919,14 +10931,14 @@ const DASHBOARD_DATA = {
     summaryKpis: [
       {
         label: 'Brent',
-        value: '$85.37',
+        value: '$84.86',
         detail: 'Live KPI',
         color: '#22c55e'
       },
       {
         label: 'Hormuz',
-        value: 'CONTESTED',
-        detail: 'Daily transits: 0',
+        value: 'CLOSED',
+        detail: 'Daily transits: 2',
         color: '#ef4444'
       }
     ],
