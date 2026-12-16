@@ -12,16 +12,16 @@ const DASHBOARD_DATA = {
   // ── META ────────────────────────────────────────────────────────────────────
   meta: {
     version: "4.0.0",
-    timestamp: "16 Dec 2026 12:40 HKT",
+    timestamp: "17 Dec 2026 03:48 HKT",
     day: 292,
     dayDate: "13 APR 2026",
-    threatLevel: "ELEVATED",
-    threatClass: "threat-orange",
-    tacoScore: 13,
+    threatLevel: "HIGH",
+    threatClass: "threat-red",
+    tacoScore: 18,
     tacoMax: 100,
     tacoPrev: 18,
     tacoPrevDay: 42,
-    tacoRegime: "BRENT $83.96",
+    tacoRegime: "BRENT $86.37",
     tacoRegimeLabel: "CEASEFIRE DAY 5: Vance 21-hour marathon talks in Islamabad END WITHOUT DEAL. Trump: 'We've won — whether we make a deal makes no difference.' US announces naval blockade of Hormuz. Mojtaba Khamenei breaks silence, vows revenge for father's assassination. Netanyahu rules out Lebanon ceasefire. Brent $101.53 (+6.7%). WTI $104.17 (+7.9%). VIX 19.23 (-1.3%). Gold $4,737 (-1.1%). CPI surges to 3.3% (gasoline +21.2%). Ceasefire nominally holds but diplomatic path severely damaged.",
     tacoRegimeColor: "#ef4444",
     tacoPhase: "ceasefire",
@@ -35,52 +35,52 @@ const DASHBOARD_DATA = {
   // ── FINANCIAL KPIs — Market Signals Tab ─────────────────────────────────────
   // NOTE: Wednesday 18 Mar — Full market day. Brent spiked to $108.52 on South Pars attack. Gold crashed. Equities red. VIX bounced.
   kpis: {
-    brent:    { label: "Brent (ICE)",      price: 83.96, change: 0.79,   changePct: 0.95,  prevClose: 83.17, cssClass: "kpi-up",   note: "▲ +0.9% · Ceasefire relief · HL $82.52 · Hormuz: Contested" },
-    wti:      { label: "WTI (NYMEX)",      price: 76.22,  change: 0.14,   changePct: 0.18,  prevClose: 76.08,  cssClass: "kpi-flat",   note: "▲ +0.2% · WTI premium persists (spread $7.74)" },
-    tnx:      { label: "US 10Y Yield",     price: 4.84,   change: -0.02,   changePct: -0.43,  prevClose: 4.86,   cssClass: "kpi-down", note: "4.84% · ▼ -0.4% · Yield steady amid ceasefire uncertainty", isPercent: true },
-    vix:      { label: "VIX",              price: 25.4,  change: 0.79,   changePct: 3.21,  prevClose: 24.61,  cssClass: "kpi-up", note: "▲ +3.2% · Risk repricing on ceasefire fragility", noDollar: true },
-    hyg:      { label: "HY Spread (HYG)",  price: 76.07,  change: -0.03,  changePct: -0.04, prevClose: 76.1,  cssClass: "kpi-flat", note: "▼ -0.0% · Credit widening — stress watch" },
-    gold:     { label: "Gold Spot",        price: 3710.2,   change: -27.9,   changePct: -0.75, prevClose: 3738.1,   cssClass: "kpi-down",   note: "▼ -0.8% · $3,710 · Safe-haven demand easing on ceasefire", formatComma: true },
-    brentWtiSpread: { label: "Brent–WTI Spread", price: 7.74, change: 0.65, changePct: 9.17, prevClose: 7.09, cssClass: "kpi-up", note: "Spread $7.74 · Spread normalizing", noDollar: false },
-    ita:      { label: "ITA (Defense ETF)", price: 71.21, change: -1.44,   changePct: -1.98,  prevClose: 72.65, cssClass: "kpi-down", note: "▼ -2.0% · Defense sector pullback on peace hopes" }
+    brent:    { label: "Brent (ICE)",      price: 86.37, change: 3.2,   changePct: 3.85,  prevClose: 83.17, cssClass: "kpi-up",   note: "▲ +3.9% · Ceasefire relief · HL $84.77 · Hormuz: Partially Closed" },
+    wti:      { label: "WTI (NYMEX)",      price: 78.15,  change: 2.07,   changePct: 2.72,  prevClose: 76.08,  cssClass: "kpi-up",   note: "▲ +2.7% · WTI premium persists (spread $8.22)" },
+    tnx:      { label: "US 10Y Yield",     price: 4.89,   change: 0.06,   changePct: 1.16,  prevClose: 4.84,   cssClass: "kpi-up", note: "4.89% · ▲ +1.2% · Yield steady amid ceasefire uncertainty", isPercent: true },
+    vix:      { label: "VIX",              price: 23.57,  change: -1.83,   changePct: -7.2,  prevClose: 25.4,  cssClass: "kpi-down", note: "▼ -7.2% · Risk repricing on ceasefire fragility", noDollar: true },
+    hyg:      { label: "HY Spread (HYG)",  price: 76.03,  change: -0.04,  changePct: -0.06, prevClose: 76.07,  cssClass: "kpi-flat", note: "▼ -0.1% · Credit widening — stress watch" },
+    gold:     { label: "Gold Spot",        price: 3659,   change: -79.1,   changePct: -2.12, prevClose: 3738.1,   cssClass: "kpi-down",   note: "▼ -2.1% · $3,659 · Safe-haven demand easing on ceasefire", formatComma: true },
+    brentWtiSpread: { label: "Brent–WTI Spread", price: 8.22, change: 1.13, changePct: 15.94, prevClose: 7.09, cssClass: "kpi-up", note: "Spread $8.22 · Spread normalizing", noDollar: false },
+    ita:      { label: "ITA (Defense ETF)", price: 70.41, change: -0.81,   changePct: -1.13,  prevClose: 71.21, cssClass: "kpi-down", note: "▼ -1.1% · Defense sector pullback on peace hopes" }
   },
 
   // ── COMPACT MARKET STRIP (Overview tab) ─────────────────────────────────────
   marketStrip: [
     {
       label: 'Brent',
-      value: '$83.96',
-      delta: '+0.9%',
+      value: '$86.37',
+      delta: '+3.9%',
       color: '#22c55e'
     },
     {
       label: 'S&P 500',
-      value: '$6,894.26',
-      delta: '-1.3%',
-      color: '#ef4444'
-    },
-    {
-      label: 'VIX',
-      value: '25.40',
-      delta: '+3.2%',
+      value: '$6,970.45',
+      delta: '+1.1%',
       color: '#22c55e'
     },
     {
+      label: 'VIX',
+      value: '23.57',
+      delta: '-7.2%',
+      color: '#ef4444'
+    },
+    {
       label: 'Gold',
-      value: '$3,710.20',
-      delta: '-0.8%',
+      value: '$3,659.00',
+      delta: '-2.1%',
       color: '#ef4444'
     },
     {
       label: '10Y',
-      value: '4.84',
-      delta: '-0.4%',
-      color: '#ef4444'
+      value: '4.89',
+      delta: '+1.2%',
+      color: '#22c55e'
     },
     {
       label: 'HYG',
-      value: '$76.07',
-      delta: '-0.0%',
+      value: '$76.03',
+      delta: '-0.1%',
       color: '#ef4444'
     }
   ],
@@ -89,15 +89,15 @@ const DASHBOARD_DATA = {
   tacoSubScoresOverview: {
     reversibility: {
       score: 35,
-      label: 'The conditional offer to reopen Hormuz leaves a possible diplomatic off-ramp. Iran\'s phased blockade challenge and continuing maritime attacks make an immediate, verified reversal uncertain.'
+      label: 'A conditional reopening offer leaves a diplomatic route to unwind some restrictions, but ongoing fighting and reported shipping incidents make rapid reversal difficult. Naval posture and disputed incident claims could lock both sides into reciprocal responses.'
     },
     rhetoric: {
-      score: 75,
-      label: 'Trump says Iran wants negotiations but questions Tehran\'s sincerity and reiterates that Iran cannot acquire a nuclear weapon. Iran\'s blockade-operation warning and conditional reopening offer combine coercive rhetoric with a narrow diplomatic signal.'
+      score: 65,
+      label: 'Iranian officials pair openness to dialogue with sovereignty conditions and demands for guarantees against renewed U.S. or Israeli action. The Guards\' announcement of a new phase of waterway management adds coercive signaling.'
     },
     diplomatic: {
-      score: 40,
-      label: 'Iran has publicly linked reopening to Washington\'s implementation of the Islamabad memorandum. No confirmed agreement, de-escalation announcement, or jointly verified steps are reported.'
+      score: 30,
+      label: 'Talks remain stalled despite the June memorandum, with reopening framed as conditional on U.S. commitments. No confirmed breakthrough or agreed implementation steps are reported.'
     },
     marketImpl: {
       score: 72,
@@ -105,7 +105,7 @@ const DASHBOARD_DATA = {
     },
     historical: {
       score: 40,
-      label: 'Past maritime crises, including the 1980s Tanker War, show that commercial traffic can face prolonged risk without a durable diplomatic settlement; they do not supply a precise probability for this confrontation. The conditional reopening signal offers a potential off-ramp, while active blockade preparations argue against treating de-escalation as the base case.'
+      label: 'Past maritime crises, including the 1980s Tanker War and the 2019 Gulf tanker incidents, show that shipping threats can persist alongside diplomatic signaling rather than resolve immediately. Those analogues support a meaningful near-term risk of continued disruption, but do not provide a reliable numeric forecast for this conflict.'
     },
     domPolitical: {
       score: 74,
@@ -865,33 +865,33 @@ const DASHBOARD_DATA = {
       scoreClass: 'taco-score-amber',
       isNew: true,
       hasRhetoricLink: false,
-      rationale: 'The conditional offer to reopen Hormuz leaves a possible diplomatic off-ramp. Iran\'s phased blockade challenge and continuing maritime attacks make an immediate, verified reversal uncertain.'
+      rationale: 'A conditional reopening offer leaves a diplomatic route to unwind some restrictions, but ongoing fighting and reported shipping incidents make rapid reversal difficult. Naval posture and disputed incident claims could lock both sides into reciprocal responses.'
     },
     {
       name: 'Rhetoric Intensity',
       subDesc: 'Words before weapons',
       weight: '20%',
       signal: 'Day 42: Hegseth — \'New regime is out of options and out of time, so they cut a deal.\' Nuclear material removal framed as agreed. Iran: \'Enrichment won\'t be curtailed\' — direct contradiction. Iran Ambassador to Pakistan: \'critical, sensitive stage.\' UK FM Cooper: Lebanon should be covered. Vance agreed Lebanon NOT covered. Netanyahu intensifying Beirut strikes (112 killed, 300+ wounded). Rhetoric is mixed: ceasefire-supporting on US-Iran bilateral front, but Lebanon front = escalatory. Score 48 (down from 52): net neutral-to-negative as Lebanon rhetoric intensifies.',
-      score: 75,
+      score: 65,
       maxScore: 100,
-      weighted: '15.0',
-      scoreClass: 'taco-score-green',
+      weighted: '13.0',
+      scoreClass: 'taco-score-amber',
       isNew: true,
       hasRhetoricLink: true,
-      rationale: 'Trump says Iran wants negotiations but questions Tehran\'s sincerity and reiterates that Iran cannot acquire a nuclear weapon. Iran\'s blockade-operation warning and conditional reopening offer combine coercive rhetoric with a narrow diplomatic signal.'
+      rationale: 'Iranian officials pair openness to dialogue with sovereignty conditions and demands for guarantees against renewed U.S. or Israeli action. The Guards\' announcement of a new phase of waterway management adds coercive signaling.'
     },
     {
       name: 'Diplomatic',
       subDesc: 'Backchannel to breakthrough',
       weight: '20%',
       signal: 'Day 42: HIGHEST DIPLOMATIC ACTIVITY OF THE WAR. Islamabad talks confirmed — Araghchi heading to Pakistan. Witkoff (not Rubio) leading US delegation — possible downgrade but still senior envoy. Pakistan hosting = neutral ground. Iran Ambassador: \'critical, sensitive stage.\' Framework on the table. But: 10-point plan vs US demands = collision course on enrichment, sanctions, Lebanon. UK pushing Lebanon inclusion (Cooper). Israel-Lebanon EXCLUDED from ceasefire per Vance. Score rises to 70: talks happening is the most important diplomatic signal of the entire conflict.',
-      score: 40,
+      score: 30,
       maxScore: 100,
-      weighted: '8.0',
-      scoreClass: 'taco-score-amber',
+      weighted: '6.0',
+      scoreClass: 'taco-score-red',
       isNew: true,
       hasRhetoricLink: false,
-      rationale: 'Iran has publicly linked reopening to Washington\'s implementation of the Islamabad memorandum. No confirmed agreement, de-escalation announcement, or jointly verified steps are reported.'
+      rationale: 'Talks remain stalled despite the June memorandum, with reopening framed as conditional on U.S. commitments. No confirmed breakthrough or agreed implementation steps are reported.'
     },
     {
       name: 'Historical Precedent',
@@ -910,13 +910,13 @@ const DASHBOARD_DATA = {
       subDesc: 'Money talks',
       weight: '10%',
       signal: 'Day 42: Markets rebounding on talks optimism. Brent $98.22 (+3.7%) — recovering from ceasefire crash but still $11 below pre-ceasefire $109. VIX 21.28 (+1.1% — slight uptick on fragility). S&P +2.5%. HL $96.70 (+7.3%), OI $313M (deleveraged from $559M ATH). HYG +0.6% (credit rally continues). Defense stocks surging: ITA +4%. Ceasefire PM 100% ($225M volume). Oil markets pricing Brent $90-100 range. Score 72 (down from 78): oil recovering rather than falling = markets less certain.',
-      score: 30,
+      score: 40,
       maxScore: 100,
-      weighted: '3.0',
-      scoreClass: 'taco-score-red',
+      weighted: '4.0',
+      scoreClass: 'taco-score-amber',
       isNew: true,
       hasRhetoricLink: false,
-      rationale: 'Brent\'s $83.17 settlement, a four-month low, indicates that markets are not pricing a large sustained supply loss at present.[2] That price signal is not a direct measure of ceasefire odds, and tanker risks could still prompt a sharp repricing.'
+      rationale: 'Brent remained in the mid-$80s but rose sharply intraday as shipping risks dominated the session.[1][2] That price action signals a material risk premium, not a clear market consensus on de-escalation.'
     },
     {
       name: 'Domestic Political',
@@ -937,19 +937,19 @@ const DASHBOARD_DATA = {
   tacoAnalytics: {
     momentum: {
       value: '+2.0',
-      note: 'A comparable prior TACO score is unavailable, so score momentum cannot be reliably calculated; today\'s conditional reopening signal is offset by blockade preparations and shipping attacks.'
+      note: 'A comparable prior TACO score is unavailable, so score momentum cannot be reliably calculated.'
     },
     regime: {
       value: 'NEGOTIATION DEADLOCK',
-      note: 'The parties have not confirmed a deal, and Iran\'s conditional reopening offer sits alongside a stated operation to challenge the US blockade.'
+      note: 'Fighting continues at reduced intensity while talks remain stalled and Hormuz shipping risk is elevated.'
     },
     lagSignal: {
-      value: 'Brent price response',
-      note: 'Brent\'s four-month low despite reported vessel incidents suggests markets currently expect exports to continue, but price alone cannot establish future transit security.[2][7]'
+      value: 'Brent intraday',
+      note: 'The sharp intraday rise reflects immediate sensitivity to shipping incidents and inventory news, but does not independently confirm a durable supply loss.[1][6]'
     },
     nextTrigger: {
-      value: 'Verified reopening or major transit interruption',
-      note: 'Track confirmed Strait transits, verified vessel damage, implementation of the Islamabad memorandum, US blockade actions, and any direct naval encounter over the next 48–72 hours.'
+      value: 'Verified reopening or confirmed vessel loss',
+      note: 'Watch for independent confirmation of tanker fires or mine damage, a formal safe-passage arrangement, U.S. blockade changes, additional attacks off Oman, and further Houthi launches toward Saudi Arabia.'
     }
   },
 
@@ -3317,7 +3317,7 @@ const DASHBOARD_DATA = {
       capacity: '7M bpd',
       currentFlow: '~5.0–5.5M bpd available; utilization uncertain',
       preWarFlow: '2.8M bpd',
-      status: 'CURRENT FLOW UNVERIFIED',
+      status: 'FLOW NOT VERIFIED · HORMUZ FRAGILE',
       note: 'D42: Hormuz transits 2-4/day (DOWN from 8/day D41 after Iran briefly closed again). Pipeline bypass demand still elevated. The brief Hormuz closure demonstrates fragility — pipeline remains critical backup. Flow easing from ~6.5M peak but still well above pre-war 2.8M.'
     },
     habshanFujairah: {
@@ -3327,23 +3327,23 @@ const DASHBOARD_DATA = {
       capacity: '1.5M bpd',
       currentFlow: '~1.5–1.8M bpd available; utilization uncertain',
       preWarFlow: '0.9M bpd',
-      status: 'CURRENT FLOW UNVERIFIED',
+      status: 'FLOW NOT VERIFIED · TRANSIT RISK',
       note: 'D42: UAE continues to route significant volumes through Fujairah bypass. Hormuz uncertainty (Iran closed it briefly Apr 8-9) keeps ADCOP flow elevated above pre-war. Will normalize only when Hormuz fully stabilizes.'
     },
     combined: {
-      note: 'Current Saudi East-West and Habshan-Fujairah flow figures are not established by the available reporting. Bypass capacity cannot be quantified against contested Hormuz transit; reports that Gulf exports are continuing do not specify these routes.[6][7]'
+      note: 'Current Saudi East-West and Habshan–Fujairah throughput figures are not available in the reporting, so effective bypass volume cannot be calculated. These routes may reduce reliance on Hormuz, but reported attacks near Oman underscore that alternative export access does not eliminate maritime risk.'
     }
   },
 
   // ── HOUTHI / RED SEA THREAT ─────────────────────────────────────────────────
   houthiRedSea: {
-    status: 'No current, verified Houthi posture or Bab el-Mandeb incident is established by the available reporting.',
-    lastVerifiedAttack: '15 December 2026 — Saudi-led coalition said it intercepted and destroyed a Houthi ballistic missile launched toward Riyadh.[1][3]',
+    status: 'Houthi threat elevated; Saudi Arabia reports recent missile and drone interceptions, but no verified Bab el-Mandeb attack is established by the available reporting.[4][10]',
+    lastVerifiedAttack: '15 Dec 2026 — Saudi Arabia said it intercepted a missile and three drones attributed to Houthi attacks; the reports do not establish an attack on Red Sea shipping.[4][10]',
     threatLevel: 'HIGH',
     babElMandeb: {
       normalFlow: '~6M bpd oil + LNG',
       currentFlow: 'REDUCED — ceasefire easing but Houthi not party to deal',
-      note: 'Current Bab el-Mandeb traffic and Houthi activity cannot be confidently assessed from the available information. The reported Iran-US conditional reopening offer concerns Hormuz and does not establish a ceasefire or a change in Red Sea risk.'
+      note: 'Current Bab el-Mandeb flow status cannot be confidently quantified from the available reporting. Saudi-bound attacks raise regional alert levels, but no ceasefire effect on Red Sea transit is verified; further attacks on shipping would rapidly increase rerouting risk.'
     },
     houthiPosture: 'D42: CEASEFIRE DAY 2 — No new Houthi attacks. However, ceasefire is US-Iran bilateral; Lebanon and proxies explicitly excluded by Netanyahu/Vance. Houthi leader praised ceasefire but reserved right to \'defend the ummah.\' Iran may restrain proxies during Islamabad talks as good-faith gesture, but this is voluntary and reversible.',
     dualChokepoint: 'D42: Hormuz 2-4/day (DOWN from 8/day D41 — Iran closed briefly Apr 8-9 over Lebanon strikes). Bab el-Mandeb quiet. DUAL CHOKEPOINT RISK REDUCED but not eliminated. Lebanon is the trigger for both: if Netanyahu continues Beirut strikes, Iran can close Hormuz again and Houthis can resume Red Sea attacks.',
@@ -5850,46 +5850,46 @@ const DASHBOARD_DATA = {
   gistBanner: {
     bullets: [
       {
-        text: 'December 16: UK maritime security reporting said two tankers were hit in the Strait of Hormuz, including a Qatar-linked gas carrier; a drone also damaged a tanker near Basra.',
+        text: 'December 16: Iran’s Revolutionary Guards Navy said four oil tankers were burning in the Strait of Hormuz and announced a “new phase of management” of the waterway; Reuters said it could not independently verify the report.',
         color: 'yellow'
       },
       {
-        text: 'December 16: Iran said it was taking steps to challenge the US naval blockade as attacks on commercial shipping raised concern in the Gulf.',
-        color: 'red'
-      },
-      {
-        text: 'December 16: Iran claimed tankers had struck mines in Hormuz; US Central Command denied the claim.',
+        text: 'December 16: Iran’s navy said a tanker caught fire and was disabled after striking a sea mine in a restricted zone in the eastern Strait of Hormuz.',
         color: 'yellow'
       },
       {
-        text: 'Trump said Iran wanted to negotiate, but he questioned Tehran\'s sincerity and maintained that Iran would not be permitted to acquire a nuclear weapon.',
+        text: 'December 16: UKMTO reported attacks on a bulk carrier and an LNG tanker off Oman.',
         color: 'red'
       },
       {
-        text: 'No confirmed diplomatic agreement or de-escalation announcement was reported.',
-        color: 'red'
+        text: 'Iran’s president said Tehran remained open to dialogue with Washington, but only on terms protecting Iran’s sovereignty and interests.',
+        color: 'yellow'
+      },
+      {
+        text: 'Iranian officials said negotiations would require guarantees against renewed US or Israeli military action.',
+        color: 'yellow'
       }
     ],
     pills: [
       {
-        label: 'Brent $83.96',
-        color: 'amber'
-      },
-      {
-        label: 'TACO 20',
-        color: 'green'
-      },
-      {
-        label: 'VIX 25.40',
+        label: 'Brent $86.37',
         color: 'red'
       },
       {
-        label: 'Hormuz CONTESTED',
+        label: 'TACO 13',
         color: 'amber'
       },
       {
-        label: 'CPI 3.7%',
+        label: 'VIX 23.57',
         color: 'amber'
+      },
+      {
+        label: 'Talks ACTIVE',
+        color: 'amber'
+      },
+      {
+        label: 'Hormuz CLOSED',
+        color: 'red'
       }
     ]
   },
@@ -5898,38 +5898,38 @@ const DASHBOARD_DATA = {
   newsNow: [
     {
       label: 'HORMUZ',
-      title: 'December 16: UK maritime security reporting said two tankers were hit in the Strait of Hor',
-      body: 'December 16: UK maritime security reporting said two tankers were hit in the Strait of Hormuz, including a Qatar-linked gas carrier; a drone also damaged a tanker near Basra.',
+      title: 'December 16: Iran’s Revolutionary Guards Navy said four oil tankers were burning in the St',
+      body: 'December 16: Iran’s Revolutionary Guards Navy said four oil tankers were burning in the Strait of Hormuz and announced a “new phase of management” of the waterway; Reuters said it could not independently verify the report.',
       color: 'yellow'
     },
     {
       label: 'HORMUZ',
-      title: 'December 16: Iran said it was taking steps to challenge the US naval blockade as attacks o',
-      body: 'December 16: Iran said it was taking steps to challenge the US naval blockade as attacks on commercial shipping raised concern in the Gulf.',
+      title: 'December 16: Iran’s navy said a tanker caught fire and was disabled after striking a sea m',
+      body: 'December 16: Iran’s navy said a tanker caught fire and was disabled after striking a sea mine in a restricted zone in the eastern Strait of Hormuz.',
+      color: 'yellow'
+    },
+    {
+      label: 'MILITARY',
+      title: 'December 16: UKMTO reported attacks on a bulk carrier and an LNG tanker off Oman',
+      body: 'December 16: UKMTO reported attacks on a bulk carrier and an LNG tanker off Oman.',
       color: 'red'
     },
     {
       label: 'HORMUZ',
-      title: 'December 16: Iran claimed tankers had struck mines in Hormuz; US Central Command denied th',
-      body: 'December 16: Iran claimed tankers had struck mines in Hormuz; US Central Command denied the claim.',
-      color: 'yellow'
-    },
-    {
-      label: 'CONFLICT',
-      title: 'December 16: Iran\'s foreign minister said the Strait could reopen the next day if Washingt',
-      body: 'December 16: Iran\'s foreign minister said the Strait could reopen the next day if Washington honored the Islamabad memorandum.',
+      title: 'December 16: Iran’s foreign minister said the Strait of Hormuz could reopen within 24 hour',
+      body: 'December 16: Iran’s foreign minister said the Strait of Hormuz could reopen within 24 hours if the United States fulfilled its commitments under the June memorandum.',
       color: 'yellow'
     },
     {
       label: 'TALKS',
-      title: 'Trump said Iran wanted to negotiate, but he questioned Tehran\'s sincerity and maintained t',
-      body: 'Trump said Iran wanted to negotiate, but he questioned Tehran\'s sincerity and maintained that Iran would not be permitted to acquire a nuclear weapon.',
+      title: 'Iran’s president said Tehran remained open to dialogue with Washington, but only on terms ',
+      body: 'Iran’s president said Tehran remained open to dialogue with Washington, but only on terms protecting Iran’s sovereignty and interests.',
       color: 'yellow'
     },
     {
       label: 'TALKS',
-      title: 'No confirmed diplomatic agreement or de-escalation announcement was reported',
-      body: 'No confirmed diplomatic agreement or de-escalation announcement was reported.',
+      title: 'Iranian officials said negotiations would require guarantees against renewed US or Israeli',
+      body: 'Iranian officials said negotiations would require guarantees against renewed US or Israeli military action.',
       color: 'yellow'
     }
   ],
@@ -5937,18 +5937,11 @@ const DASHBOARD_DATA = {
   // ── 3. ANALYTICAL SIGNALS ────────────────────────────────────────────────────
   analyticalSignals: [
     {
-      label: 'Ceasefire Compliance',
-      value: 'DAY 252 ✓',
-      score: 8,
-      scoreColor: '#f59e0b',
-      detail: 'No confirmed ceasefire; Iran says the Strait could reopen if Washington honors an Islamabad memorandum, while hostilities and maritime attacks continue.'
-    },
-    {
       label: 'Diplomatic Engagement',
       value: 'ACTIVE',
       score: 6,
       scoreColor: '#f59e0b',
-      detail: 'Trump said Iran wanted to negotiate, but he questioned Tehran\'s sincerity and maintained that Iran would not be permitted to acquire a nuclear weapon.'
+      detail: 'Iran’s president said Tehran remained open to dialogue with Washington, but only on terms protecting Iran’s sovereignty and interests.'
     },
     {
       label: 'Rhetoric Temperature',
@@ -5961,9 +5954,9 @@ const DASHBOARD_DATA = {
 
   // ── 4. D-LIVE BOX ────────────────────────────────────────────────────────────
   dLive: {
-    label: 'D292 — Hormuz Standoff (16 Dec 2026, Wednesday)',
-    brentRange: '$81–$87',
-    brentNote: 'Brent settled at $83.17, a four-month low, and was trading around $83–$84 on Dec. 16 despite tanker incidents.[2][8][9] Expect an $81–$87 range: verified shipping disruption or escalation could lift prices, while continued exports and progress on the Islamabad memorandum could cap gains.',
+    label: 'D292 — Hormuz Shipping Shock (16 Dec, Wednesday)',
+    brentRange: '$83–$90',
+    brentNote: 'Brent traded around $84–$86 on Dec. 16, with intraday reports showing a sharp rise as shipping risks and a U.S. inventory draw drove prices higher.[1][2][6] Expect a volatile $83–$90 range: verified damage or further attacks could extend the risk premium, while credible reopening steps could reverse gains.',
     tacoEst: '18–24',
     tacoNote: 'A current, independently defined TACO reading is unavailable. The Strait-reopening offer points toward conditional diplomacy, but blockade preparations and continuing maritime attacks keep the near-term signal tilted toward escalation.',
     narrative: 'Day 42 is the most diplomatically consequential day since the war began. Islamabad talks are underway — Araghchi confirmed, Witkoff leading the US side. The ceasefire is holding on paper (attacks ZERO) but structurally fragile: Netanyahu\'s Beirut strikes killed 112+ and triggered Iran to close Hormuz briefly. Both sides claim victories that cannot coexist — Iran says enrichment continues, US says uranium removal is agreed. The 10-point plan demands are maximalist from Iran\'s side. The talks test whether any middle ground exists. Lebanon is the ticking bomb: excluded from the ceasefire by design, it\'s the vector through which the truce most likely breaks. Oil at $98 is pricing ~60% talks progress but hedging Lebanon risk.'
@@ -5971,74 +5964,74 @@ const DASHBOARD_DATA = {
 
   // ── 5. ANALYTICAL OUTLOOK ────────────────────────────────────────────────────
   analyticalOutlook: {
-    label: 'D292 Outlook — Conditional Diplomacy, Active Maritime Risk',
+    label: 'D292 Outlook — Shipping Risk, Talks Stalled',
     basisCards: [
       {
-        label: 'Hormuz shipping',
-        value: 'CONTESTED',
-        detail: 'Tankers have reportedly been hit, and Iran\'s mine-strike claim is disputed by US Central Command. The incidents raise risk, but reported Gulf exports have continued.',
+        label: 'Hormuz',
+        value: 'PARTIALLY CLOSED',
+        detail: 'Iran says it is entering a new phase of waterway management, while reports of fires aboard four tankers have not been independently verified.[9] Separate shipping incidents and mine claims keep transit risk elevated.',
         borderColor: '#94a3b8',
         valueColor: '#94a3b8'
       },
       {
-        label: 'Diplomatic channel',
-        value: 'CONDITIONAL',
-        detail: 'Iran says the Strait could reopen within 24 hours if Washington honors the Islamabad memorandum. No agreement or confirmed de-escalation has been announced.',
-        borderColor: '#94a3b8',
-        valueColor: '#94a3b8'
+        label: 'Diplomacy',
+        value: 'STALLED',
+        detail: 'Tehran says reopening could follow U.S. compliance with the June memorandum, but negotiations remain conditional on guarantees against renewed military action.',
+        borderColor: '#f59e0b',
+        valueColor: '#f59e0b'
       },
       {
-        label: 'Blockade posture',
-        value: 'ESCALATING',
-        detail: 'Iran says it is preparing a phased operation to challenge the US naval blockade. That raises the risk of a direct encounter even as Tehran signals a possible reopening.',
-        borderColor: '#ef4444',
-        valueColor: '#ef4444'
+        label: 'Shipping',
+        value: 'ELEVATED RISK',
+        detail: 'UKMTO reported attacks on a bulk carrier and an LNG tanker off Oman; the LNG vessel sustained an engine-room fire and its crew was reported safe.[3][4]',
+        borderColor: '#f59e0b',
+        valueColor: '#f59e0b'
       },
       {
-        label: 'Oil response',
-        value: 'PRICE-RESILIENT',
-        detail: 'Brent settled at $83.17, a four-month low, as supply and demand concerns outweighed the reported vessel attacks.[2] Persistent shipping risk remains a potential upside shock.',
+        label: 'Brent',
+        value: 'VOLATILE',
+        detail: 'Brent traded in the mid-$80s, with intraday gains tied to shipping tensions and a reported U.S. crude-stock draw.[1][2][6]',
         borderColor: '#94a3b8',
         valueColor: '#94a3b8'
       }
     ],
     pathProbabilities: [
       {
-        trigger: 'Washington takes steps Iran accepts as honoring the Islamabad memorandum, followed by a confirmed reopening.',
-        name: 'Conditional reopening',
+        trigger: 'No major confirmed escalation occurs and both sides maintain conditional, stalled diplomacy.',
+        name: 'Managed standoff',
+        prob: '50%',
+        brentRange: '$83–$90',
+        barWidth: '50%',
+        barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
+        nameColor: '#f59e0b',
+        drivers: 'Reduced-intensity fighting and the possibility of reopening under the June memorandum constrain, but do not remove, the shipping risk premium.'
+      },
+      {
+        trigger: 'A verified mine strike, additional vessel attack, or prolonged closure materially disrupts transit.',
+        name: 'Shipping escalation',
         prob: '30%',
-        brentRange: '$78–$85',
+        brentRange: '$90–$105',
         barWidth: '30%',
         barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
-        nameColor: '#f59e0b',
-        drivers: 'Both sides have an expressed incentive to avoid sustained disruption, but their competing claims and blockade positions complicate verification.'
-      },
-      {
-        trigger: 'No memorandum implementation or reopening is confirmed, while intermittent vessel attacks continue.',
-        name: 'Prolonged contested passage',
-        prob: '45%',
-        brentRange: '$81–$89',
-        barWidth: '45%',
-        barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
-        nameColor: '#f59e0b',
-        drivers: 'Shipping risk persists, but current price action suggests traders still expect exports to hold up.[2][7]'
-      },
-      {
-        trigger: 'Iran\'s phased operation produces a direct encounter with US forces or a major interruption to commercial transit.',
-        name: 'Blockade confrontation',
-        prob: '25%',
-        brentRange: '$88–$105',
-        barWidth: '25%',
-        barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
         nameColor: '#ef4444',
-        drivers: 'Military signaling and attacks on shipping increase the chance of rapid escalation, though a sustained supply loss is not established.'
+        drivers: 'Attacks near Oman, Iran\'s announced new waterway management phase, and uncertainty over reported tanker fires raise tail risk.'
+      },
+      {
+        trigger: 'The parties publicly agree on steps implementing the June memorandum and safe passage resumes.',
+        name: 'Conditional reopening',
+        prob: '20%',
+        brentRange: '$75–$84',
+        barWidth: '20%',
+        barGradient: 'linear-gradient(90deg, #ef4444, #f59e0b)',
+        nameColor: '#f59e0b',
+        drivers: 'Iran has linked reopening to U.S. commitments, while Washington\'s blockade posture and demands for security guarantees remain obstacles.'
       }
     ],
     supplyDisruption: {
-      current: 'Elevated maritime threat; sustained export interruption unconfirmed.',
-      risk: 'The Strait remains contested amid reported tanker damage and Iran\'s challenge to the US blockade. Brent\'s four-month low suggests markets are not yet pricing a lasting supply interruption.[2][7]',
+      current: 'Hormuz partially closed; shipping incidents reported, scale of disruption unverified.',
+      risk: 'The immediate risk is episodic vessel damage and insurance or routing disruption rather than a quantified, confirmed loss of regional production. Brent\'s mid-$80s trading and sharp intraday response show sensitivity to new incident reports.[1][2]',
       hormuz: '2-4 transits/day (down from 8/day D41 — Iran closed briefly over Lebanon)',
-      watchpoint: 'Watch for verified vessel damage, changes in transit or export flows, and evidence that either side is implementing the Islamabad memorandum.'
+      watchpoint: 'Independent confirmation of tanker damage, mine incidents, or a formal transit/reopening arrangement over the next 48 hours.'
     },
     tacoTrajectory: 'TACO HOLDING at 18 — waiting for Islamabad outcome. If framework → 22-25. If stall → 16-18. If collapse → 5-8. Lebanon is the swing variable.',
     disclaimer: 'Forecast based on open-source intelligence and market data. Not investment advice.'
@@ -6047,53 +6040,53 @@ const DASHBOARD_DATA = {
   // ── 6. KEY TRIGGERS ──────────────────────────────────────────────────────────
   keyTriggers: [
     {
-      title: 'December 16: UK maritime security reporting said two tankers were hit in the Str',
+      title: 'December 16: Iran’s Revolutionary Guards Navy said four oil tankers were burning',
       titleColor: '#f59e0b',
-      body: 'December 16: UK maritime security reporting said two tankers were hit in the Strait of Hormuz, including a Qatar-linked gas carrier; a drone also damaged a tanker near Basra.'
+      body: 'December 16: Iran’s Revolutionary Guards Navy said four oil tankers were burning in the Strait of Hormuz and announced a “new phase of management” of the waterway; Reuters said it could not independently verify the report.'
     },
     {
-      title: 'December 16: Iran said it was taking steps to challenge the US naval blockade as',
+      title: 'December 16: Iran’s navy said a tanker caught fire and was disabled after striki',
+      titleColor: '#f59e0b',
+      body: 'December 16: Iran’s navy said a tanker caught fire and was disabled after striking a sea mine in a restricted zone in the eastern Strait of Hormuz.'
+    },
+    {
+      title: 'December 16: UKMTO reported attacks on a bulk carrier and an LNG tanker off Oman',
       titleColor: '#ef4444',
-      body: 'December 16: Iran said it was taking steps to challenge the US naval blockade as attacks on commercial shipping raised concern in the Gulf.'
-    },
-    {
-      title: 'December 16: Iran claimed tankers had struck mines in Hormuz; US Central Command',
-      titleColor: '#f59e0b',
-      body: 'December 16: Iran claimed tankers had struck mines in Hormuz; US Central Command denied the claim.'
-    },
-    {
-      title: 'Ceasefire Status (Day 292)',
-      titleColor: '#f59e0b',
-      body: 'No confirmed ceasefire; Iran says the Strait could reopen if Washington honors an Islamabad memorandum, while hostilities and maritime attacks continue.'
+      body: 'December 16: UKMTO reported attacks on a bulk carrier and an LNG tanker off Oman.'
     },
     {
       title: 'Hormuz Passage',
       titleColor: '#22c55e',
-      body: 'Status: contested. Daily transits: N/A.'
+      body: 'Status: partially_closed. Daily transits: N/A.'
+    },
+    {
+      title: 'Diplomatic Outlook',
+      titleColor: '#f59e0b',
+      body: 'Iran’s president said Tehran remained open to dialogue with Washington, but only on terms protecting Iran’s sovereignty and interests.. Iranian officials said negotiations would require guarantees against renewed US or Israeli military action.. The United States maintained a naval blockade, according to Iranian reporting, while Iranian officials discussed breaking it.'
     }
   ],
 
   // ── 7. INTELLIGENCE TAB ──────────────────────────────────────────────────────
   intelligence: {
     diplomatic: {
-      badge: 'CEASEFIRE',
-      badgeColor: '#f59e0b',
+      badge: 'TALKS',
+      badgeColor: '#22c55e',
       sections: [
         {
           title: 'Diplomatic Status — Day 292',
-          items: ['No confirmed ceasefire; Iran says the Strait could reopen if Washington honors an Islamabad memorandum, while hostilities and maritime attacks continue.']
+          items: ['Fighting continues at reduced intensity; talks remain stalled despite a June memorandum of understanding, and Iran says Hormuz could reopen if the United States meets its commitments.']
         },
         {
-          title: 'Trump said Iran wanted to negotiate, but he questioned Tehran\'s sincerity and ma',
-          items: ['Trump said Iran wanted to negotiate, but he questioned Tehran\'s sincerity and maintained that Iran would not be permitted to acquire a nuclear weapon.']
+          title: 'Iran’s president said Tehran remained open to dialogue with Washington, but only',
+          items: ['Iran’s president said Tehran remained open to dialogue with Washington, but only on terms protecting Iran’s sovereignty and interests.']
         },
         {
-          title: 'No confirmed diplomatic agreement or de-escalation announcement was reported',
-          items: ['No confirmed diplomatic agreement or de-escalation announcement was reported.']
+          title: 'Iranian officials said negotiations would require guarantees against renewed US ',
+          items: ['Iranian officials said negotiations would require guarantees against renewed US or Israeli military action.']
         },
         {
-          title: 'Iran announced preparations for a phased military operation against the US naval',
-          items: ['Iran announced preparations for a phased military operation against the US naval blockade.']
+          title: 'The United States maintained a naval blockade, according to Iranian reporting, w',
+          items: ['The United States maintained a naval blockade, according to Iranian reporting, while Iranian officials discussed breaking it.']
         }
       ],
       sources: [
@@ -6136,12 +6129,12 @@ const DASHBOARD_DATA = {
       ]
     },
     energy: {
-      badge: 'CONTESTED',
+      badge: 'PARTIALLY_CLOSED',
       badgeColor: '#22c55e',
       sections: [
         {
           title: 'Energy & Shipping — Day 292',
-          items: ['Hormuz status: CONTESTED', 'Daily transits: N/A']
+          items: ['Hormuz status: PARTIALLY_CLOSED', 'Daily transits: N/A']
         }
       ],
       sources: [
@@ -6163,41 +6156,41 @@ const DASHBOARD_DATA = {
 
   // ── 8. NEXT 48H CATALYSTS ────────────────────────────────────────────────────
   next48h: {
-    badge: 'CEASEFIRE DAY 252',
+    badge: 'NEGOTIATIONS — OUTCOME PENDING',
     catalysts: [
       {
         rank: '1',
-        title: 'December 16: UK maritime security reporting said two tankers were hit in the Str',
+        title: 'December 16: Iran’s Revolutionary Guards Navy said four oil tankers were burning',
         outcomeLabel: 'ESCALATION vs DE-ESCALATION',
-        body: 'December 16: UK maritime security reporting said two tankers were hit in the Strait of Hormuz, including a Qatar-linked gas carrier; a drone also damaged a tanker near Basra.',
+        body: 'December 16: Iran’s Revolutionary Guards Navy said four oil tankers were burning in the Strait of Hormuz and announced a “new phase of management” of the waterway; Reuters said it could not independently verify the report.',
         color: 'yellow'
       },
       {
         rank: '2',
-        title: 'December 16: Iran said it was taking steps to challenge the US naval blockade as',
+        title: 'December 16: Iran’s navy said a tanker caught fire and was disabled after striki',
         outcomeLabel: 'ESCALATION vs DE-ESCALATION',
-        body: 'December 16: Iran said it was taking steps to challenge the US naval blockade as attacks on commercial shipping raised concern in the Gulf.',
-        color: 'red'
+        body: 'December 16: Iran’s navy said a tanker caught fire and was disabled after striking a sea mine in a restricted zone in the eastern Strait of Hormuz.',
+        color: 'yellow'
       },
       {
         rank: '3',
         title: 'Ceasefire Compliance',
         outcomeLabel: 'HOLD vs COLLAPSE',
-        body: 'No confirmed ceasefire; Iran says the Strait could reopen if Washington honors an Islamabad memorandum, while hostilities and maritime attacks continue.',
+        body: 'Fighting continues at reduced intensity; talks remain stalled despite a June memorandum of understanding, and Iran says Hormuz could reopen if the United States meets its commitments.',
         color: 'yellow'
       },
       {
         rank: '4',
         title: 'Hormuz Passage',
         outcomeLabel: 'OPEN vs BLOCKADE',
-        body: 'Current status: CONTESTED. Transits: N/A/day.',
+        body: 'Current status: PARTIALLY_CLOSED. Transits: N/A/day.',
         color: 'green'
       },
       {
         rank: '5',
         title: 'Diplomatic Track',
         outcomeLabel: 'RESUME vs STALL',
-        body: 'Trump said Iran wanted to negotiate, but he questioned Tehran\'s sincerity and maintained that Iran would not be permitted to acquire a nuclear weapon.. No confirmed diplomatic agreement or de-escalation announcement was reported.',
+        body: 'Iran’s president said Tehran remained open to dialogue with Washington, but only on terms protecting Iran’s sovereignty and interests.. Iranian officials said negotiations would require guarantees against renewed US or Israeli military action.',
         color: 'yellow'
       }
     ]
@@ -9579,11 +9572,11 @@ const DASHBOARD_DATA = {
       note: 'Current speculative positioning cannot be confidently verified here; directional exposure is likely volatile as traders balance elevated prompt risk against the possibility of a short diplomatic pause.'
     },
     brentWtiSpread: {
-      current: '+$7.74',
+      current: '+$8.22',
       preWar: '+$3.50',
-      widening: '+$4.24 widening',
-      brentPrice: '$83.96',
-      wtiPrice: '$76.22',
+      widening: '+$4.72 widening',
+      brentPrice: '$86.37',
+      wtiPrice: '$78.15',
       commentary: 'WTI premium at $2.64 — Brent $101.53 vs WTI $104.17. Spread widening as ceasefire fragility reprices US supply premium. Pre-war spread was +$3.50 (Brent premium). Inversion persists — US-specific supply disruption pricing.'
     },
     optionsIntelligence: {
@@ -9620,13 +9613,13 @@ const DASHBOARD_DATA = {
         }
       ],
       bottomLine: 'Options market is hedging BOTH directions but tilted to upside risk. The ceasefire compressed IV but Lebanon-driven Hormuz re-closure rebuilt the right tail. Market message: ceasefire is priced, but collapse isn\'t ruled out.',
-      note: 'Implied volatility remains in a high, event-driven regime, with the largest premium concentrated in near-dated Brent and maritime-risk hedges. Five-day strike restraint may compress volatility briefly, but mine or tanker confirmation would restore the spike.'
+      note: 'Intraday Brent moves indicate heightened event sensitivity, but current options-implied volatility data are unavailable.'
     }
   },
 
   // ── 11. OPERATIONS ───────────────────────────────────────────────────────────
   operations: {
-    badge: 'CEASEFIRE · DAY 252',
+    badge: 'NEGOTIATIONS',
     kpis: [
       {
         label: 'US KIA',
@@ -9638,15 +9631,8 @@ const DASHBOARD_DATA = {
     ],
     indicators: [
       {
-        indicator: 'Ceasefire status',
-        value: 'HOLDING',
-        dir: '↑',
-        dirClass: 'ind-up',
-        notes: 'No confirmed ceasefire; Iran says the Strait could reopen if Washington honors an Islamabad memorandum, while hostilities and maritime attac'
-      },
-      {
         indicator: 'Hormuz transit',
-        value: 'CONTESTED',
+        value: 'PARTIALLY_CLOSED',
         dir: '↓',
         dirClass: 'ind-down',
         notes: 'Daily transits: N/A'
@@ -9654,10 +9640,10 @@ const DASHBOARD_DATA = {
     ],
     pipeline: {
       petrolineValue: '~5.0–5.5M bpd available; utilization uncertain',
-      petrolineStatus: 'CURRENT FLOW UNVERIFIED',
+      petrolineStatus: 'FLOW NOT VERIFIED · HORMUZ FRAGILE',
       petrolineDetail: 'D42: Hormuz transits 2-4/day (DOWN from 8/day D41 after Iran briefly closed again). Pipeline bypass demand still elevated. The brief Hormuz closure demonstrates fragility — pipeline remains critical backup. Flow easing from ~6.5M peak but still well above pre-war 2.8M.',
       adcopValue: '~1.5–1.8M bpd available; utilization uncertain',
-      adcopStatus: 'CURRENT FLOW UNVERIFIED',
+      adcopStatus: 'FLOW NOT VERIFIED · TRANSIT RISK',
       adcopDetail: 'D42: UAE continues to route significant volumes through Fujairah bypass. Hormuz uncertainty (Iran closed it briefly Apr 8-9) keeps ADCOP flow elevated above pre-war. Will normalize only when Hormuz fully stabilizes.'
     },
     uaeAttackSummary: {
@@ -9700,7 +9686,7 @@ const DASHBOARD_DATA = {
         keyInsight: 'At Day 42, first face-to-face talks. Korean War ceasefire at D38, first talks at D43 (Kaesong) — remarkably similar timeline. 2006 Lebanon War: UNSCR 1701 at Day 34 required Lebanon inclusion. In 4/5 analogous conflicts where initial ceasefire talks featured incompatible demands, the ceasefire survived the first round in 68% of cases. Base rate for Brent exceeding $105 within 7 days given current $98 and Hormuz fragility: 32%. Polymarket at 100% ceasefire is overconfident — historical base rate for 2-week ceasefire surviving: 57%.',
         signals: [
           {
-            text: 'The market\'s muted oil response to reported attacks suggests traders currently see sustained supply disruption as less likely than intermittent risk, though this can change abruptly.[2]',
+            text: 'Conditional diplomatic language without implementation steps favors continued volatility over a near-term durable settlement.',
             color: '#f59e0b'
           }
         ],
@@ -9711,7 +9697,7 @@ const DASHBOARD_DATA = {
         keyInsight: 'The dominant feedback loop has SHIFTED from the oil-politics spiral (D1-D39) to a new DIPLOMACY-SPOILER loop: Islamabad talks progress → market relief → Lebanon escalation by Netanyahu → Iran Hormuz response → talks disruption → market anxiety. Netanyahu is the spoiler player — his payoff function diverges from the US-Iran cooperative game. The Chicken game over Hormuz has evolved: Iran uses brief closures as calibrated signals (not full blockade) to punish Lebanon exclusion without killing the ceasefire.',
         signals: [
           {
-            text: 'A conditional reopening offer and a phased blockade challenge create a feedback loop in which each side\'s attempt to establish leverage can either force talks or trigger a confrontation.',
+            text: 'Each side\'s security conditions and maritime pressure create a reciprocal escalation loop, while a verified reopening commitment could interrupt it.',
             color: '#ef4444'
           }
         ],
@@ -9722,7 +9708,7 @@ const DASHBOARD_DATA = {
         keyInsight: 'The knife-edge variable has SHIFTED from Hormuz transit (D41) to LEBANON ESCALATION TEMPO. Netanyahu\'s Beirut strikes killed 112 — if this intensity continues (or increases), Iran\'s restraint breaks and the ceasefire collapses. The sensitivity is extreme: a single high-casualty Beirut strike during Islamabad talks could cause Iran to walk out + close Hormuz. The talks themselves are NOT the knife-edge — both sides want to be seen negotiating. Lebanon is the exogenous shock that bifurcates all scenarios.',
         signals: [
           {
-            text: 'A verified mine strike or direct naval encounter could turn the disputed claims into a sudden shipping and oil-market regime shift.',
+            text: 'A confirmed mine strike or misattributed vessel attack could abruptly shift the conflict from managed disruption to wider maritime confrontation.',
             color: '#ef4444'
           }
         ],
@@ -9733,7 +9719,7 @@ const DASHBOARD_DATA = {
         keyInsight: 'Emergent pattern: CEASEFIRE-ERA MARKET DIVERGENCE. Dubizzle listings UP (+193), DubiCars DOWN (-535) — first time these platforms have diverged since the war began. This micro-signal suggests ground-level actors are confused about direction: some re-listing (optimism), others delisting (deals completed or withdrawn). The macro pattern is STABLE: oil at $98, VIX at 21, S&P at 6783 — markets in a narrow band. System complexity is DECREASING — fewer actors, fewer fronts, narrower price ranges. But Lebanon is an anti-complexity injection: it adds a non-linear variable that resists the simplification trend.',
         signals: [
           {
-            text: 'Unverified incident claims, commercial shipping decisions, and the absence of a confirmed memorandum implementation make risk dependent on interacting state and market responses.',
+            text: 'Shipping confidence depends on independent verification and coordinated safe-passage arrangements, not solely on political statements.',
             color: '#f59e0b'
           }
         ],
@@ -10020,7 +10006,7 @@ const DASHBOARD_DATA = {
   },
   // ── ARSENAL & ATTRITION MONITOR ──────────────────────────────────────────
   arsenal: {
-    badge: 'ACTIVE BLOCKADE POSTURE',
+    badge: 'ACTIVE HOSTILITIES · REDUCED INTENSITY',
     iran: [
       {
         label: 'MRBM (Shahab-3, Emad, Sejjil)',
@@ -10207,38 +10193,38 @@ const DASHBOARD_DATA = {
       steps: [
         {
           label: 'Oil Price Increase',
-          value: '+14.7%',
-          detail: '$83.96 vs $73.20 baseline',
+          value: '+18.0%',
+          detail: '$86.37 vs $73.20 baseline',
           color: '#f59e0b'
         },
         {
           label: 'Energy CPI Impact',
-          value: '+3.38%',
+          value: '+4.14%',
           detail: 'Fed passthrough coefficient: 0.23',
           color: '#f59e0b'
         },
         {
           label: 'Headline Direct',
-          value: '+0.24pp',
+          value: '+0.29pp',
           detail: 'BLS energy weight: 7%',
           color: '#f59e0b'
         },
         {
           label: 'With Second-Round',
-          value: '+0.45pp',
+          value: '+0.52pp',
           detail: '×1.27 multiplier + 0.15pp food',
           color: '#f59e0b'
         },
         {
           label: 'Estimated CPI',
           value: '2.9%',
-          detail: '2.4% baseline + 0.45pp war premium',
+          detail: '2.4% baseline + 0.52pp war premium',
           color: '#f59e0b'
         }
       ],
       result: {
         headline: '~2.9%',
-        explanation: 'Brent at $83.96 (+14.7% vs pre-war baseline). Oil-to-CPI passthrough model estimates headline CPI at ~2.9% (war premium +0.45pp over 2.4% baseline).'
+        explanation: 'Brent at $86.37 (+18.0% vs pre-war baseline). Oil-to-CPI passthrough model estimates headline CPI at ~2.9% (war premium +0.52pp over 2.4% baseline).'
       },
       methodology: 'Dallas Fed elasticity (10% oil → +0.23% energy CPI) × BLS energy weight (7%) × second-round multiplier (1.27) + food acceleration (0.15pp). Source: FEDS Notes 2024, Dallas Fed Working Paper 2023.'
     },
@@ -10253,7 +10239,7 @@ const DASHBOARD_DATA = {
       {
         component: 'Food',
         preWar: '2.5%',
-        current: '3.1%',
+        current: '3.4%',
         delta: '+0.6pp',
         deltaColor: '#f59e0b'
       },
@@ -10283,12 +10269,12 @@ const DASHBOARD_DATA = {
         {
           label: 'Next FOMC',
           value: 'January 27, 2027',
-          detail: 'The available results do not provide verified CME FedWatch probabilities or specific Iran-war oil-price commentary. The December FOMC statement said inflation remained elevated and the Fed raised rate',
+          detail: 'The November CPI release reported elevated energy inflation, while commentary linked 2026 inflation risks to the U.S. war with Iran and threats to the Strait of Hormuz. Gasoline prices had eased from ',
           color: '#f59e0b'
         },
         {
           label: 'Market Pricing',
-          value: 'Hold 5% · Hike 95%',
+          value: 'Hold 25% · Hike 71%',
           detail: 'CME FedWatch implied probabilities.',
           color: '#f59e0b'
         }
@@ -10402,12 +10388,12 @@ const DASHBOARD_DATA = {
 
   ceasefireAnalytics: {
     meta: {
-      badge: 'CEASEFIRE DAY 252',
+      badge: 'DAY 292',
       asOf: '2026-04-10T05:42:00+08:00',
       day: 292,
-      tacoScore: 13,
+      tacoScore: 18,
       polyCeasefire: 100,
-      headline: 'December 16: UK maritime security reporting said two tankers were hit in the Strait of Hormuz, including a Qatar-linked gas carrier; a drone also damaged a tanker near Basra.'
+      headline: 'December 16: Iran’s Revolutionary Guards Navy said four oil tankers were burning in the Strait of Hormuz and announced a “new phase of management” of the waterway; Reuters said it could not independently verify the report.'
     },
     usDemands: [
       {
@@ -10779,7 +10765,7 @@ const DASHBOARD_DATA = {
         iran: 1
       },
       currentDay: 'DAY 252',
-      status: 'No confirmed ceasefire; Iran says the Strait could reopen if Washington honors an Islamabad memorandum, while hostilities and maritime attacks continue.'
+      status: 'Fighting continues at reduced intensity; talks remain stalled despite a June memorandum of understanding, and Iran says Hormuz could reopen if the United States meets its commitments.'
     },
     compromiseZone: {
       headline: 'Narrow but Real: A JCPOA-Plus Framework Exists If Both Sides Accept Asymmetric Concessions',
@@ -10868,7 +10854,7 @@ const DASHBOARD_DATA = {
           marketImpact: 'Brent exceeds $150. Global oil supply disrupted by 15–20%. VIX above 50. S&P drops 20–30%. Gold above $3,200. Global recession. Potential disruption to 30% of world oil transit through Hormuz.'
         }
       ],
-      note: 'A possible narrow compromise is verified Strait reopening in exchange for mutually accepted steps under the Islamabad memorandum, while keeping the nuclear dispute on a separate negotiating track. No confirmed agreement shows that either side has accepted such sequencing.'
+      note: 'A plausible convergence would pair Iranian safe passage and staged Hormuz reopening with verifiable U.S. implementation of June memorandum commitments. Security guarantees or monitoring could address Tehran\'s demand for protection against renewed strikes, but no agreed terms are reported.'
     },
     chinaFactor: {
       headline: 'Beijing Calculates: 50% Tariff Pain vs. Strategic Foothold in Iran — Revealed Preference Is to Absorb and Delay',
@@ -10920,7 +10906,7 @@ const DASHBOARD_DATA = {
         ceasefireRisk: 'High',
         riskColor: '#ef4444',
         demandAffected: 'Iran #10 (all fronts ceasefire) — BLOCKED; also destabilizes US #8 (energy infrastructure) and US #9 (Hormuz) through reactive Iranian escalation',
-        note: 'A verified violation involving commercial shipping or forces could prompt retaliation, tighter maritime restrictions, and a sudden rise in oil and freight risk premiums. Brent is currently near a four-month low, but a material interruption could reverse that price signal quickly.[2][7]'
+        note: 'A confirmed ceasefire breach involving a vessel or military target would likely raise Brent\'s risk premium and prompt heightened naval protection or retaliation; today\'s trading already showed a sharp response to shipping-risk news.[1][3] The specific military response cannot be forecast from the available reporting.'
       },
       {
         violation: 'Drone incursion into Iranian airspace (US/Israeli origin)',
@@ -10947,20 +10933,14 @@ const DASHBOARD_DATA = {
     summaryKpis: [
       {
         label: 'Brent',
-        value: '$83.96',
+        value: '$86.37',
         detail: 'Live KPI',
         color: '#22c55e'
       },
       {
         label: 'Hormuz',
-        value: 'CONTESTED',
+        value: 'PARTIALLY_CLOS',
         detail: 'Daily transits: N/A',
-        color: '#ef4444'
-      },
-      {
-        label: 'US KIA',
-        value: '25',
-        detail: 'Through D292',
         color: '#ef4444'
       }
     ],
